@@ -360,12 +360,12 @@ section{scroll-margin-top:0}
 .masthead{height:43px}
 #cover{--badge-lift:103px;padding-top:14px}
 #cover .scene{margin-top:14px}
-#cover .editorial-credential{display:block;width:min(100%,580px);min-height:0;margin-inline:auto;padding:clamp(24px,5vw,47px);text-align:left;background:#fff4f8;border:5px solid #f5dbe7;border-radius:20px;outline:1px solid #fff;outline-offset:-7px;box-shadow:0 15px 26px #76324b26;color:#492037}
-#cover .badge{width:min(var(--card-width),580px)}
-#cover .credential-label{font:700 11px/1.45 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.13em;color:#852449;margin:0 0 12px}
-#cover .editorial-credential h1{margin:0;color:#492037;font:400 clamp(36px,6.1vw,72px)/.92 Georgia,serif;letter-spacing:-.06em;overflow-wrap:normal}
-#cover .credential-role{font:700 16px/1.45 Arial,sans-serif;color:#852449;margin:13px 0 0}
-#cover .credential-fields{font:13px/1.55 Arial,sans-serif;border-top:1px solid #dfafc3;padding-top:12px;margin:15px 0 0;color:#604153}
+#cover .editorial-credential{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:0;width:100%;aspect-ratio:1.91;min-height:0;margin-inline:auto;padding:clamp(13px,6.1cqw,36px);text-align:left;background:#fff4f8;border:clamp(3px,.9cqw,5px) solid #f5dbe7;border-radius:clamp(13px,3.45cqw,20px);outline:1px solid #fff;outline-offset:clamp(-7px,-1.21cqw,-4px);box-shadow:0 15px 26px #76324b26;color:#492037}
+#cover .badge{width:min(var(--card-width),580px);container-type:inline-size}
+#cover .credential-label{font:700 clamp(9px,1.95cqw,11px)/1.35 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.13em;color:#852449;margin:0 0 clamp(7px,2.05cqw,12px)}
+#cover .editorial-credential h1{margin:0;color:#492037;font:400 clamp(24px,11.8cqw,68px)/.96 Georgia,serif;letter-spacing:-.06em;overflow-wrap:normal}
+#cover .credential-role{font:700 clamp(12px,2.8cqw,16px)/1.25 Arial,sans-serif;color:#852449;margin:clamp(6px,2.25cqw,13px) 0 0}
+#cover .credential-fields{font:clamp(10px,2.3cqw,13px)/1.35 Arial,sans-serif;border-top:1px solid #dfafc3;padding-top:clamp(6px,2.1cqw,12px);margin:clamp(7px,2.6cqw,15px) 0 0;color:#604153}
 #cover .positioning-intro{max-width:53ch;text-align:center;margin:0 0 12px;padding-inline:4px;color:#604153;font:clamp(14px,2vw,17px)/1.55 Arial,sans-serif}
 #cover .cover-bottom{gap:9px}
 @media(max-width:650px){.masthead{height:43px}#cover{--badge-lift:90px;padding-top:13px}#cover .scene{margin-top:5px}}
