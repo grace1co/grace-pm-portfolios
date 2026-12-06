@@ -356,28 +356,44 @@ section{scroll-margin-top:0}
 @media(min-width:800px){#cover .card-copy h2{font-size:clamp(28px,4vw,39px)}}
 @media(max-width:650px){#cover{--badge-lift:48px}}
 @media print{body{background:white}body>*:not(#resume){display:none!important}#resume{background:white;padding:0}.resume-inner{padding:0;border:0;color:black}.resume-inner button{display:none}.resume-inner .job{break-inside:avoid}}
-</style><style id="editorial-credential-cover">
-.masthead{height:43px}
-#cover{min-height:calc(100svh - 43px);padding:14px 16px 20px;gap:clamp(14px,2.4vh,24px)}
-#cover .cover-kicker{color:#ce104c;font:750 clamp(27px,5.5vw,46px)/1.12 Arial,sans-serif;letter-spacing:-.035em;text-align:center;text-wrap:balance;margin:0}
-#cover .scene{--hardware-height:72px;width:min(760px,88vw);height:auto;margin:0;flex-shrink:0}
-#cover .rig{position:relative;top:auto;left:auto;width:100%;height:auto;padding-top:var(--hardware-height);transform-origin:50% 0}
-#cover .strap{left:calc(50% - 15px);height:32px}
-#cover .ring{left:calc(50% - 20px);top:24px;height:25px}
-#cover .clip{left:calc(50% - 9px);top:45px;height:37px}
-#cover .badge{position:relative;top:auto;left:auto;width:100%;translate:none;container-type:inline-size}
-#cover .editorial-credential{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:0;width:100%;min-height:52.36cqw;margin-inline:auto;padding:clamp(13px,6.1cqw,36px);text-align:left;background:#fff4f8;border:clamp(3px,.9cqw,5px) solid #f5dbe7;border-radius:clamp(13px,3.45cqw,20px);outline:1px solid #fff;outline-offset:clamp(-7px,-1.21cqw,-4px);box-shadow:0 15px 26px #76324b26;color:#492037}
-#cover .editorial-credential h1{margin:0;color:#492037;font:400 clamp(24px,10.5cqw,70px)/1 Georgia,serif;letter-spacing:-.06em;overflow-wrap:normal}
-#cover .credential-role{font:700 clamp(13px,4cqw,21px)/1.25 Arial,sans-serif;color:#852449;margin:clamp(6px,2.25cqw,13px) 0 0}
-#cover .credential-fields{font:clamp(12px,3.4cqw,16px)/1.35 Arial,sans-serif;border-top:1px solid #dfafc3;padding-top:clamp(6px,2.1cqw,12px);margin:clamp(7px,2.6cqw,15px) 0 0;color:#604153}
-#cover .cover-bottom{gap:8px;padding:0}
-#cover .positioning-intro{max-width:57ch;text-align:center;margin:0 0 4px;padding-inline:4px;color:#604153;font:clamp(16px,2.6vw,19px)/1.45 Arial,sans-serif}
-#cover .cta{font-size:18px;padding:12px 24px;gap:22px}
-#cover .cover-resume{padding:4px 8px}
-#cover .cover-pagination{width:min(760px,100%);min-height:42px;margin-top:auto;display:grid;grid-template-columns:42px 1fr 42px;align-items:center;justify-items:center}
+</style><style id="desktop-portfolio-cover">
+#cover{min-height:100svh;display:grid;align-content:center;justify-items:center;gap:clamp(22px,5vh,54px);padding:clamp(32px,8vh,84px) 6vw 22px;background:radial-gradient(ellipse at 20% 10%,#fff2f7,transparent 55%),radial-gradient(ellipse at 95% 60%,#ed93bb,transparent 70%),linear-gradient(145deg,#f4afce,#ffe4ef 55%,#f6a8ca)}
+#cover::before,#cover::after{display:none}
+.cover-opening{width:min(1320px,100%);display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.35fr);gap:clamp(26px,5.5vw,84px);align-items:center}
+.cover-kicker{margin:0 0 16px;padding-bottom:12px;border-bottom:2px solid #aa1751;color:#6b1130;font-size:clamp(11px,1.2vw,17px);font-weight:750;letter-spacing:.18em;text-transform:uppercase}
+.cover-identity h1{margin:0;color:#680e2e;font:400 clamp(49px,7.65vw,112px)/.88 Georgia,serif;letter-spacing:-.065em}
+.cover-role{display:inline-block;margin:18px 0 14px;padding:5px 12px;color:#920d46;background:#fac2dc;border-radius:9px;font-weight:750;font-size:clamp(17px,2vw,24px)}
+.cover-specialties{margin:0;padding-top:12px;border-top:1px solid #ce77a0;color:#422032;font-size:15px;line-height:1.5}
+#cover .positioning-intro{margin:20px 0 23px;padding-left:15px;border-left:3px solid #c53070;color:#422032;font-size:clamp(16px,1.55vw,21px);line-height:1.45}
+.cover-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#cover .cta,#cover .cover-resume{display:inline-flex;align-items:center;gap:10px;padding:11px 16px;border-radius:28px;font:700 15px/1.3 Arial,sans-serif;text-decoration:none}
+#cover .cta{background:linear-gradient(#bd306d,#a41650);color:white;box-shadow:none}
+#cover .cover-resume{border:1px solid #8e1747;color:#741539}
+#cover .cover-links a:hover{box-shadow:0 3px 10px #85174e38}
+.cover-workspace{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
+.cover-panel{min-width:0;border:1px solid #fff9;border-radius:16px;background:#fff9fc;box-shadow:0 14px 24px #842b5040;overflow:hidden}
+.cover-timeline{grid-column:1/-1}
+.cover-panel h2{margin:0;padding:12px 14px;background:#f7e7ef;color:#58223d;font-size:15px}
+.cover-panel-content{padding:14px}
+.cover-panel p{margin:0 0 10px}
+.cover-panel p:last-child{margin-bottom:0}
+.cover-example{font-size:13px;color:#714c63}
+.cover-chart{display:grid;grid-template-columns:minmax(90px,1.3fr) minmax(0,2fr);font-size:clamp(11px,1.2vw,14px);color:#412236}
+.cover-chart > *{border-bottom:1px solid #eed5e2;padding:6px}
+.cover-months{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;color:#6b3b53}
+.cover-track{display:grid;grid-template-columns:repeat(5,1fr);align-items:center;background:repeating-linear-gradient(to right,#eed5e2 0 1px,transparent 1px 20%)}
+.cover-track span{height:11px;border-radius:12px;background:var(--bar,#bd3070);grid-column:var(--months)}
+.cover-checklist{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.4}
+.cover-checklist li+li{margin-top:7px}
+.cover-checklist li::before{content:"✓";color:#a81652;margin-right:8px;font-weight:bold}
+.cover-snapshot strong{display:block;color:#690e30;font-size:clamp(16px,1.8vw,22px)}
+.cover-snapshot progress{width:100%;accent-color:#b92162}
+.cover-pagination{width:min(1320px,100%);min-height:42px;display:grid;grid-template-columns:42px 1fr 42px;align-items:center;justify-items:center}
 #cover .nav-arrow,#cover .gallery-toggle{width:42px;height:42px}
 body:not(.past-cover) #cover .nav-arrows{position:static;transform:none;grid-column:2}
 body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
+@media(max-width:780px){.cover-opening{grid-template-columns:1fr;width:min(540px,100%)}.cover-identity h1 br{display:none}.cover-identity h1 br::after{content:" "}}
+@media(max-width:370px){.cover-workspace{grid-template-columns:1fr}.cover-timeline{grid-column:auto}}
 </style><style id="applied-experience-style">
 #experience .results-inner{max-width:1120px}
 #experience .project-grid{gap:14px;align-items:stretch}
@@ -418,20 +434,32 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 #resume .resume-pages{--paper-height:min(max(240px,calc(100svh - 205px)),129.3cqw);display:grid;justify-items:center;align-content:start;gap:18px;width:min(100%,calc(var(--paper-height) * 1160 / 1500 + 16px));height:var(--paper-height);margin:0 auto;overflow:auto;scrollbar-gutter:stable}
 #resume .resume-pages img{display:block;width:100%;height:var(--paper-height);object-fit:contain;background:#fff;box-shadow:0 3px 12px #762b491c}
 @media print{#resume .resume-actions,#resume .resume-scroll-hint{display:none}#resume .resume-pages{width:100%;height:auto;overflow:visible;scrollbar-gutter:auto}#resume .resume-pages img{height:auto;box-shadow:none;break-after:page}#resume .resume-pages img:last-child{break-after:auto}}
-</style></head><body><header class="masthead"><a class="brand" href="#">Grace Whitmore</a><button type="button" id="motion" aria-pressed="false">Pause motion</button></header><main id="cover">
+</style></head><body><main id="cover">
+<div class="cover-opening">
+<div class="cover-identity">
 <p class="cover-kicker">Project Management Portfolio</p>
-<div class="scene" aria-label="Grace Whitmore’s portfolio credential on a white lanyard">
-<div class="rig">
-<div class="strap" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div><div class="clip" aria-hidden="true"></div>
-<div class="badge"><div class="tab" aria-hidden="true"></div>
-<div class="holder editorial-credential">
-<h1>Grace Whitmore</h1>
-<p class="credential-role">Project Manager</p>
-<p class="credential-fields">Healthcare IT · Software Implementation · Project Delivery</p>
-</div></div>
+<h1>Grace <br>Whitmore</h1>
+<p class="cover-role">Project Manager</p>
+<p class="cover-specialties">Healthcare IT · Software Implementation · Project Delivery</p>
+<p class="positioning-intro">I turn complex healthcare and technology initiatives into clear plans, coordinated execution, and measurable outcomes.</p>
+<div class="cover-links"><a class="cta" href="#experience">Explore My Portfolio <span aria-hidden="true">→</span></a><a class="cover-resume" href="#resume">View Résumé</a></div>
+</div>
+<div class="cover-workspace" aria-label="Illustrative healthcare IT project previews">
+<article class="cover-panel cover-timeline">
+<h2>Healthcare IT Implementation · Project Timeline</h2>
+<div class="cover-panel-content">
+<p class="cover-example">Sample project plan</p>
+<div class="cover-chart" role="img" aria-label="Requirements and planning from January to February, build and configuration from February to March, testing from March to April, and deployment and handoff from April to May.">
+<span>Phase</span><div class="cover-months"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span></div>
+<span>Requirements &amp; Planning</span><div class="cover-track"><span style="--months:1/3"></span></div>
+<span>Build &amp; Configuration</span><div class="cover-track"><span style="--months:2/4;--bar:#e2589b"></span></div>
+<span>Testing (UAT)</span><div class="cover-track"><span style="--months:3/5;--bar:#ee90bb"></span></div>
+<span>Deployment &amp; Handoff</span><div class="cover-track"><span style="--months:4/6"></span></div>
+</div></div></article>
+<article class="cover-panel"><h2>Key Focus</h2><div class="cover-panel-content"><ul class="cover-checklist"><li>Project planning</li><li>Stakeholder alignment</li><li>Delivery and testing</li><li>Operational handoff</li></ul></div></article>
+<article class="cover-panel cover-snapshot"><h2>Project Snapshot</h2><div class="cover-panel-content"><p><strong>Healthcare IT Implementation</strong></p><p class="cover-example">Illustrative progress · 78%</p><progress value="78" max="100" aria-label="Illustrative project progress">78%</progress></div></article>
 </div>
 </div>
-<div class="cover-bottom"><p class="positioning-intro">I turn complex healthcare and technology initiatives into clear plans, coordinated execution, and measurable outcomes.</p><a class="cta" href="#experience">Explore My Portfolio <span class="button-arrow" aria-hidden="true">→</span></a><a class="cover-resume" href="#resume">View Résumé</a></div>
 <div class="cover-pagination">
 <div class="nav-arrows" aria-label="Section navigation"><button type="button" class="nav-arrow" id="prevSlide" aria-label="Previous slide" disabled="">‹</button><span class="nav-counter" id="navCounter" aria-live="polite">1 / 6</span><button type="button" class="nav-arrow" id="nextSlide" aria-label="Next slide">›</button></div>
 <button type="button" class="gallery-toggle" id="galleryToggle" aria-label="Open portfolio overview" title="Portfolio overview (G)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></button>
@@ -567,34 +595,5 @@ else if(event.key==='ArrowLeft'){event.preventDefault();go(current-1)}
 else if(event.key.toLowerCase()==='g'){event.preventDefault();openGallery()}
 });
 track();
-})();
-</script><script>
-(()=>{
-const rig=document.querySelector('.rig'),badge=document.querySelector('.badge'),toggle=document.getElementById('motion');
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-let angle=reduced.matches?0:0.035,velocity=0,paused=reduced.matches,dragging=false,lastX=0,lastTime=0,previous=0,clock=0;
-function labels(){if(!toggle)return;toggle.textContent=paused?'Resume motion':'Pause motion';toggle.setAttribute('aria-pressed',String(paused))}
-labels();
-if(toggle)toggle.onclick=()=>{paused=!paused;labels()};
-
-reduced.addEventListener('change',e=>{paused=e.matches;if(paused){angle=0;velocity=0}labels()});
-badge.addEventListener('pointerdown',e=>{dragging=true;badge.setPointerCapture(e.pointerId);lastX=e.clientX;lastTime=e.timeStamp});
-badge.addEventListener('pointermove',e=>{
-if(!dragging)return;
-const dt=Math.max(.008,(e.timeStamp-lastTime)/1000),dx=e.clientX-lastX;
-angle=Math.max(-.22,Math.min(.22,angle-dx/850));
-velocity=Math.max(-.55,Math.min(.55,-dx/850/dt));
-lastX=e.clientX;lastTime=e.timeStamp;
-});
-function release(){dragging=false}
-badge.addEventListener('pointerup',release);badge.addEventListener('pointercancel',release);badge.addEventListener('lostpointercapture',release);
-function frame(now){
-const dt=Math.min(.033,(now-previous)/1000||.016);previous=now;
-if(!paused&&!dragging){clock+=dt;velocity+=(-angle*3.2-velocity*.85+Math.sin(clock*1.6)*.032)*dt;angle+=velocity*dt}
-rig.style.transform='rotate('+angle+'rad)';
-badge.style.transform='rotate('+(-angle*.88)+'rad)';
-requestAnimationFrame(frame);
-}
-requestAnimationFrame(frame);
 })();
 </script></body></html>
