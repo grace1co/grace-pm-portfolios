@@ -1,86 +1,384 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Grace Whitmore’s project management portfolio covering healthcare IT, software implementation, and regulated delivery.">
-<title>Grace Whitmore | Project Management Portfolio</title>
-<style>
-:root{color-scheme:light;--paper:#f6f7fb;--white:#fff;--ink:#172842;--muted:#44536b;--navy:#14243e;--blue:#19498b;--line:#d7e0ee;--pale:#eaf1fa}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid #a85d20;outline-offset:4px}h1,h2,h3{line-height:1.1;margin:0 0 .8rem}h1,h2{font-family:Georgia,serif;letter-spacing:-.035em}h1{font-size:clamp(3rem,10vw,6.7rem)}h2{font-size:clamp(2.1rem,5vw,3.3rem)}h3{font-size:1.3rem}p{margin:.4rem 0 1rem}.wrap{width:min(1080px,calc(100% - 2.5rem));margin-inline:auto}.skip{position:absolute;left:-1000px}.skip:focus{left:1rem;top:1rem;background:white;padding:.5rem;z-index:1}.top{background:var(--navy);color:#fff}.nav{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1.2rem 0;border-bottom:1px solid #48617e}.nav a,.hero a{color:#fff}.nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;list-style:none;margin:0;padding:0}.nav .brand{font-weight:750;text-decoration:none}.hero{padding:clamp(3rem,8vw,6rem) 0}.hero p{max-width:65ch;color:#e1ebfa}.hero .specialty{font-size:clamp(1.05rem,3vw,1.45rem);color:#fff}.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}.actions a{display:inline-block;border:1px solid #c8d8ed;border-radius:.35rem;padding:.6rem 1rem;text-decoration:none;font-weight:650}.actions a:first-child{background:white;color:var(--navy)}.section{padding:clamp(2.5rem,6vw,4.6rem) 0;border-bottom:1px solid var(--line)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.5rem}.card,.case{background:var(--white);border:1px solid var(--line);border-radius:.65rem;padding:clamp(1rem,3vw,1.8rem)}.card p:last-child,.case p:last-child{margin-bottom:0}.case{margin-top:1.3rem}.case .meta{color:var(--muted);font-weight:650}.case h3{font:700 clamp(1.5rem,3vw,2rem)/1.12 Georgia,serif}.case details{border-top:1px solid var(--line);margin-top:1.2rem;padding-top:1rem}.case summary{cursor:pointer;font-weight:700;color:var(--blue)}.artifact-links{columns:2;column-gap:2rem;padding-left:1.25rem}.artifact-links li{break-inside:avoid;margin-bottom:.35rem}.primary-link{display:inline-block;margin-top:.3rem;font-weight:700}.process{padding-left:1.4rem;margin-bottom:0}.process li{margin:.6rem 0}.resume{max-width:85ch}.resume h3{margin-top:1.7rem}.resume .job{border-top:1px solid var(--line);margin-top:.9rem;padding-top:.85rem}.resume .job p{margin-bottom:.15rem}.resume .job ul{margin:.4rem 0 .8rem;padding-left:1.25rem}.dates{color:var(--muted)}footer{padding:2rem 0;background:var(--pale)}footer p{margin:0}
-@media(max-width:700px){.cards{grid-template-columns:1fr}.nav{align-items:flex-start}.nav ul{justify-content:flex-end}.artifact-links{columns:1}}
-@media print{.nav,.top,#experience,#case-studies,#approach,footer,.skip{display:none}.wrap{width:100%}body{background:#fff;color:#000;font-size:10pt}#resume{padding:0;border:none}.resume .job{break-inside:avoid}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-<nav class="wrap nav" aria-label="Main navigation">
-<a class="brand" href="#top">Grace Whitmore</a>
-<ul><li><a href="#experience">Experience</a></li><li><a href="#case-studies">Case Studies</a></li><li><a href="#resume">Résumé</a></li></ul>
-</nav>
-<div class="wrap hero" id="top">
-<h1>Grace Whitmore</h1>
-<p class="specialty">Project Management · Healthcare IT · Software Implementation</p>
-<p>I help teams turn requirements into a delivery plan and follow it through testing, sign-off, and handoff. My experience includes infrastructure migrations, software implementations, Epic EHR workflow enhancements, and pharmacy operations analysis. I have a B.S. in Computer Science from Central Michigan University.</p>
-<div class="actions"><a href="#case-studies">Explore Case Studies</a><a href="#resume">View Résumé</a></div>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Grace Whitmore’s project management portfolio and résumé, covering healthcare IT, software implementation, and regulated project delivery."><title>Grace Whitmore | Project Manager Portfolio</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff9fc;color:#302732;font-family:Arial,sans-serif}
+main{min-height:100svh;display:flex;align-items:center;flex-direction:column;overflow:hidden;padding:0 16px 30px}
+.scene{width:min(900px,100%);height:clamp(440px,80svh,760px);position:relative}
+.rig{position:absolute;top:-10px;left:50%;width:0;height:0;transform-origin:0 0}
+.strap{position:absolute;top:0;left:-15px;width:30px;height:230px;background:repeating-linear-gradient(100deg,#fff 0px,#fff 2px,#e4dce2 3px,#f7f2f6 4px);border-inline:1px solid #d1c5ce;box-shadow:3px 0 8px #5c3c5015}
+.ring{position:absolute;top:216px;left:-20px;width:40px;height:30px;border:4px solid #a3a3aa;border-radius:0 0 24px 24px;box-shadow:inset 0 0 0 2px white,1px 2px 3px #0002}
+.clip{position:absolute;top:241px;left:-9px;width:18px;height:46px;border:4px solid #aaaab1;border-radius:7px 7px 10px 10px;background:linear-gradient(90deg,#ddd,#fff,#bbb);z-index:2}
+.badge{position:absolute;top:276px;left:0;width:var(--card-width,660px);transform-origin:50% 0;translate:-50% 0;cursor:grab;touch-action:none;filter:drop-shadow(6px 16px 13px #68525e25)}
+.badge:active{cursor:grabbing}
+.tab{width:74px;height:28px;background:linear-gradient(110deg,#eee,#fff,#d9d9df);border:1px solid #ccc;border-radius:25px 25px 0 0;margin:auto;position:relative}
+.tab:after{content:"";position:absolute;left:25px;top:7px;width:23px;height:8px;background:#9f999f;border-radius:9px;box-shadow:inset 0 2px 2px #6666}
+.holder{position:relative;aspect-ratio:1.91;border:8px solid #e5e2e7;border-radius:25px;background:#ffebf5;overflow:hidden;box-shadow:inset 0 0 0 2px #fff}
+.holder img{position:absolute;width:123.92%;max-width:none;left:-11.83%;top:-45.24%;pointer-events:none;user-select:none}
+.controls{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:8px}
+button{font:inherit;background:white;border:1px solid #decdd8;padding:10px 18px;border-radius:30px;cursor:pointer;color:inherit}
+button:focus-visible{outline:3px solid #a88bc3;outline-offset:4px}
+.hint{font-size:14px;color:#746572;margin:0}
+@media(max-width:600px){.strap{height:170px}.ring{top:156px}.clip{top:181px}.badge{top:216px}.scene{height:480px}.holder{border-width:5px;border-radius:16px}}
+</style><style>
+html{scroll-behavior:smooth}body{background:#fff9fc}
+.masthead{height:86px;margin:auto;width:min(1280px,100%);padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font:bold 27px Georgia,serif;text-decoration:none;color:#29232a}
+.portfolio-label,.eyebrow,.bottom-note{font-size:10px;letter-spacing:2px}
+.masthead button{font-size:11px;border:0;background:transparent;padding:12px}
+main{min-height:calc(100svh - 86px);padding:15px 20px 32px;position:relative}
+.intro{text-align:center}.eyebrow{color:#8a7085;margin:12px 0 20px}
+h1{font:normal clamp(32px,4.4vw,60px)/1.06 Georgia,serif;letter-spacing:-2px;margin:0}
+.lead{color:#8a7985;font-size:14px;margin:18px 0 0}
+.scene{height:510px;width:min(940px,100%);margin-top:16px}
+.strap{height:115px}.ring{top:101px}.clip{top:126px}.badge{top:161px}
+.holder{display:grid;grid-template-columns:29% 1fr;gap:6%;align-items:center;padding:6%;background:#ffebf5;border:7px solid #e5e2e7;border-radius:24px}
+.portrait{min-width:0}.holder .portrait img{position:static;display:block;width:100%;height:auto;aspect-ratio:.89;object-fit:cover;object-position:center 24%;border-radius:12px}
+.barcode{height:23px;margin-top:12px;background:repeating-linear-gradient(90deg,#222 0 1px,white 1px 3px,#222 3px 5px,white 5px 6px,#222 6px 7px,white 7px 10px);border:4px solid white}
+.card-copy{min-width:0}.card-copy h2{font:bold clamp(23px,4vw,45px)/1 Georgia,serif;margin:0 0 9px;color:#090909}
+.job{font:clamp(11px,1.7vw,19px) monospace;margin:0 0 20px;color:#151515}
+.skills{font:clamp(7px,1.05vw,11px)/1.6 monospace;background:white;border-radius:22px;padding:8px 12px;white-space:nowrap;margin:0 0 22px;color:#161616}
+.summary{font:clamp(8px,1.15vw,12px)/1.65 monospace;margin:0;color:#151515}
+.cover-bottom{display:flex;flex-direction:column;align-items:center;gap:17px}.hint{font-size:12px;color:#a18a99}
+.cta{display:flex;align-items:center;gap:40px;text-decoration:none;color:#29232a;background:#fff;border:1px solid #dfcbd7;border-radius:40px;padding:17px 25px;font-size:14px;box-shadow:0 5px 15px #8d607915;transition:transform .2s}
+.cta:hover{transform:translateY(-3px)}.cta:focus-visible{outline:3px solid #a88bc3;outline-offset:4px}.cta span{font-size:20px}
+.bottom-note{color:#ad94a4;font-size:9px;margin-top:6px}
+.about{max-width:760px;margin:80px auto;padding:50px 28px 90px;border-top:1px solid #e8d7e2;scroll-margin-top:30px}
+.about h2{font:normal 45px Georgia,serif;margin:0 0 25px}.about>p:not(.eyebrow){font-size:19px;line-height:1.8;color:#746572}.about a{color:#80647a;font-size:13px}
+@media(max-width:600px){.masthead{height:70px;padding:0 20px}.portfolio-label{display:none}main{padding-top:20px;min-height:calc(100svh - 70px)}.eyebrow{font-size:8px;letter-spacing:1.2px}h1{letter-spacing:-1px}.lead{font-size:12px}.scene{height:370px;margin-top:15px}.strap{height:110px}.ring{top:96px}.clip{top:121px}.badge{top:156px}.holder{border-width:4px;border-radius:15px}.job{margin-bottom:12px}.skills{white-space:normal;padding:5px 7px;margin-bottom:12px}.barcode{height:17px;margin-top:7px}.hint{font-size:11px}.cta{padding:15px 23px}.cover-bottom{gap:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
+</style><style>
+body{background:radial-gradient(ellipse at 84% 64%,#ffb9d2 0%,transparent 57%),radial-gradient(ellipse at 8% 92%,#ffd0df 0%,transparent 48%),linear-gradient(115deg,#fff0f5 0%,#ffe0eb 50%,#ffc5da 100%);background-attachment:fixed}
+.masthead{visibility:hidden}
+.intro{position:relative}
+.intro h1{font-family:Arial,sans-serif;font-weight:750;font-size:clamp(42px,6.2vw,80px);letter-spacing:-2px;color:#ce104c;line-height:1.12}
+.portfolio-subtitle{font-size:clamp(11px,1.7vw,21px);font-weight:700;letter-spacing:clamp(2px,.48vw,6px);color:#803565;margin:22px 0 0}
+main:before,main:after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:#ff89b2;pointer-events:none;opacity:.7}
+main:before{left:18%;top:70%}main:after{right:18%;top:80%;width:8px;height:8px;opacity:.4}
+.cta{font-family:Georgia,'Times New Roman',serif;border:0;background:#fff;padding:17px 25px;gap:40px;color:#171217;border-radius:40px;box-shadow:0 3px 2px #0003;transition:box-shadow .2s}
+.cta:hover{transform:none;box-shadow:0 4px 4px #0003}
+.cta .button-arrow{width:19px;height:19px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #29232a;border-radius:50%;font:14px/1 Arial,sans-serif}
+.hint,.bottom-note{color:#86496e}
+.about{border-color:#dca5bf}
+@media(max-width:600px){.intro h1{font-size:43px}.portfolio-subtitle{font-size:11px;letter-spacing:2.5px;margin-top:17px}.cta{padding:15px 23px}}
+</style><style>
+/* Extend the strap to the viewport top without moving the card. */
+body{overflow-x:hidden}main{overflow:visible}
+.scene{--lanyard-extension:253px}
+.rig{top:calc(-10px - var(--lanyard-extension))}
+.strap{height:calc(115px + var(--lanyard-extension))}
+.ring{top:calc(101px + var(--lanyard-extension))}
+.clip{top:calc(126px + var(--lanyard-extension))}
+.badge{top:calc(161px + var(--lanyard-extension))}
+.intro{z-index:3;pointer-events:none}
+.cover-bottom{margin-top:40px}
+@media(max-width:600px){
+.scene{--lanyard-extension:195px}
+.strap{height:calc(110px + var(--lanyard-extension))}
+.ring{top:calc(96px + var(--lanyard-extension))}
+.clip{top:calc(121px + var(--lanyard-extension))}
+.badge{top:calc(156px + var(--lanyard-extension))}
+.cover-bottom{margin-top:40px}
+}
+</style><style>
+main{padding-top:60px}
+.holder{aspect-ratio:1.91;overflow:visible;min-height:0}
+.scene{height:530px}
+.cover-bottom{margin-top:0;gap:0}.strap{height:calc(95px + var(--lanyard-extension))}.ring{top:calc(81px + var(--lanyard-extension))}.clip{top:calc(106px + var(--lanyard-extension))}.badge{top:calc(141px + var(--lanyard-extension))}
+@media(max-width:600px){
+main{padding-top:55px}
+.scene{height:390px}
+.holder{aspect-ratio:auto;min-height:calc(var(--card-width) / 1.91)}
+.cover-bottom{margin-top:0}
+}
+</style><style>
+.intro{transform:translateY(12px)}
+.cover-bottom{margin-top:16px}
+.cta{font-size:16px;padding:19px 29px;gap:44px}
+.cta .button-arrow{width:21px;height:21px;font-size:15px}
+@media(max-width:600px){
+.cover-bottom{margin-top:16px}
+.cta{font-size:16px;padding:17px 27px;gap:40px}
+}
+</style><style>
+.about.introduction-slide{max-width:none;margin:70px 0 0;padding:90px 6% 85px;min-height:100svh;border:0;scroll-margin-top:0;display:flex;align-items:center;background:radial-gradient(ellipse at 88% 75%,#ffbad3 0%,transparent 58%),linear-gradient(115deg,#fff0f5,#ffe1eb 52%,#ffc5da)}
+.introduction-inner{width:min(1120px,100%);margin:auto}
+.introduction-slide .eyebrow{font-size:11px;letter-spacing:2.5px;color:#803565;margin:0 0 22px}
+.introduction-slide h2{font:700 clamp(40px,5.2vw,66px)/1.15 Arial,sans-serif;color:#ce104c;margin:0 0 45px;letter-spacing:-1.5px;text-align:center}
+.introduction-content{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:65px;align-items:center}
+.introduction-copy p{font:400 clamp(16px,1.6vw,20px)/1.8 Arial,sans-serif;color:#171217;margin:0 0 20px}
+.introduction-copy p:last-child{margin-bottom:0}
+.introduction-photo{display:block;width:280px;height:280px;border-radius:50%;object-fit:cover;object-position:center 25%;box-shadow:0 15px 40px #a44e7220}
+.introduction-slide .back-cover{display:inline-block;margin-top:45px;color:#803565;text-decoration:none;font-size:13px}
+.back-cover:focus-visible{outline:3px solid #a88bc3;outline-offset:5px}
+@media(max-width:700px){
+.about.introduction-slide{padding:65px 25px;min-height:100svh}
+.introduction-slide h2{text-align:left;font-size:42px;margin-bottom:30px}
+.introduction-content{grid-template-columns:1fr;gap:30px}
+.introduction-photo{width:200px;height:200px;justify-self:center}
+.introduction-copy p{font-size:16px;line-height:1.75}
+.introduction-slide .eyebrow{font-size:10px}
+}
+</style><style>
+.results-slide{min-height:100svh;padding:65px 5% 55px;background:radial-gradient(ellipse at 90% 80%,#ffbad3,transparent 60%),linear-gradient(115deg,#fff0f5,#ffe1eb 52%,#ffc5da);display:flex;align-items:center}
+.results-inner{max-width:1440px;width:100%;margin:auto}
+.results-slide .eyebrow{font-size:10px;letter-spacing:2.5px;color:#803565;margin:0 0 17px}
+.results-slide h2{font:700 clamp(32px,4vw,55px)/1.12 Arial,sans-serif;letter-spacing:-1.5px;color:#ce104c;margin:0 0 12px}
+.results-subtitle{font-size:17px;color:#803565;margin:0 0 8px}
+.results-credit{font-size:12px;color:#8b657d;margin:0 0 28px}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.project{background:#fffafddd;border:1px solid #d67da4;border-radius:15px;overflow:hidden}
+.project h3{font:700 17px/1.4 Arial,sans-serif;color:white;background:linear-gradient(110deg,#ab2d65,#d5598e);padding:20px;margin:0;min-height:88px;display:flex;align-items:center}
+.project dl{margin:0;padding:22px}
+.project dt{font-size:11px;letter-spacing:.6px;font-weight:700;color:#96305d;margin:0 0 7px}
+.project dd{font-size:14px;line-height:1.6;color:#171217;margin:0 0 20px}
+.project .lesson-label{border-top:1px solid #ecc0d4;padding-top:18px}
+.project .lesson{font-weight:700;color:#96305d;margin-bottom:0}
+.results-slide .back-cover{display:inline-block;margin-top:28px;color:#803565;font-size:13px;text-decoration:none}
+.results-link{display:inline-block;margin-left:25px;color:#803565;font-size:13px;text-decoration:none}
+@media(max-width:900px){.project-grid{grid-template-columns:1fr}.project h3{min-height:0}.results-slide{padding:65px 25px}.project dl{display:grid;grid-template-columns:80px 1fr;gap:15px}.project dd,.project dt{margin:0}.project .lesson-label{border:0;padding-top:0}.project .lesson{border-top:1px solid #ecc0d4;padding-top:12px}}
+@media(min-width:901px) and (max-height:850px){.results-slide{padding-top:40px;padding-bottom:40px}.project dd{font-size:13px;line-height:1.5;margin-bottom:15px}.project dl{padding:18px}.project h3{padding:17px;font-size:16px}.results-slide h2{font-size:42px}}
+</style><style>
+.framework-slide{min-height:100svh;padding:75px 6%;background:radial-gradient(ellipse at 90% 80%,#ffbad3,transparent 60%),linear-gradient(115deg,#fff0f5,#ffe1eb 52%,#ffc5da)}
+.framework-inner{max-width:1050px;margin:auto}.framework-slide .eyebrow{color:#803565;font-size:10px;letter-spacing:2.5px}
+.framework-slide h2{font:700 clamp(32px,4vw,52px)/1.15 Arial,sans-serif;color:#ce104c;letter-spacing:-1px;margin:0 0 35px}
+.phases{display:flex;flex-direction:column;gap:14px}.phase{background:#fffafde8;border:1px solid #efbfd5;border-radius:20px;box-shadow:0 6px 20px #a1487010;transition:background .2s,box-shadow .2s}
+.phase:hover,.phase[open]{background:#fffaff;box-shadow:0 12px 30px #a1487020}
+.phase summary{display:flex;align-items:center;gap:25px;padding:24px 28px;cursor:pointer;list-style:none}.phase summary::-webkit-details-marker{display:none}
+.phase summary:focus-visible{outline:3px solid #a88bc3;border-radius:20px}
+.phase-number{color:#ce104c;background:#ffe5ef;width:48px;height:48px;display:grid;place-items:center;flex-shrink:0;border-radius:50%;font-size:17px;font-weight:700}
+.phase-heading{display:flex;flex-direction:column;gap:8px;flex:1}.phase-heading strong{font-size:20px;color:#ce104c}.phase-heading>span{font-size:15px;font-style:italic;color:#bb4f7d}
+.phase-plus{font-size:27px;color:#c45182}.phase[open] .phase-plus{transform:rotate(45deg)}
+.phase-detail{padding:0 34px 28px 101px;animation:phase-reveal .25s ease}.phase-detail p,.phase-detail li{font-size:15px;line-height:1.7;color:#221a20}
+.phase-detail h3{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#803565;margin:22px 0 10px}.phase-detail ul{padding-left:20px;columns:2;column-gap:35px}.phase-detail li{break-inside:avoid;margin-bottom:8px}.phase-outcome{border-top:1px solid #ecc0d4}
+.framework-slide .back-cover{display:inline-block;margin-top:30px;color:#803565;text-decoration:none;font-size:13px}
+@keyframes phase-reveal{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.framework-slide{padding:60px 22px}.phase summary{gap:14px;padding:20px 17px}.phase-heading strong{font-size:16px}.phase-heading>span{font-size:12px;line-height:1.5}.phase-number{width:36px;height:36px;font-size:14px}.phase-detail{padding:0 22px 25px}.phase-detail ul{columns:1}.phase-detail p,.phase-detail li{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.phase,.phase-detail{animation:none;transition:none}}
+</style><style>
+.results-slide{min-height:100svh;padding:45px 6%;align-items:center}
+.results-inner{max-width:1120px}
+.results-slide h2{margin-bottom:26px;font-size:clamp(32px,4vw,52px)}
+.results-slide .eyebrow{margin-bottom:17px}
+.project-grid{gap:16px}
+.project{border-radius:13px}
+.project h3{min-height:72px;padding:14px 17px;font-size:16px;line-height:1.35}
+.project dl{padding:17px}
+.project dt{font-size:10px;margin-bottom:5px;letter-spacing:.5px}
+.project dd{font-size:13px;line-height:1.5;margin-bottom:14px}
+.project .lesson-label{padding-top:12px}
+.project .lesson{margin-bottom:0}
+.results-slide .back-cover,.results-slide .results-link{margin-top:22px}
+@media(min-width:901px){.results-slide{height:100svh;min-height:740px}.about.introduction-slide{min-height:740px;height:100svh}}
+@media(max-width:900px){.results-slide{padding:60px 25px;height:auto}.project h3{min-height:0}.project dl{gap:12px}.project dt,.project dd{margin:0}.project .lesson-label{padding-top:0}.project .lesson{padding-top:10px}}
+</style><style>
+.results-slide{padding:32px 6%}
+.results-slide h2{margin-bottom:20px}
+.results-slide .eyebrow{margin-bottom:12px}
+.project-grid{gap:14px}
+.project h3{min-height:60px;padding:11px 14px;font-size:15px;line-height:1.3}
+.project dl{padding:13px 14px}
+.project dt{font-size:10px;margin-bottom:4px}
+.project dd{font-size:13px;line-height:1.42;margin-bottom:10px}
+.project .lesson-label{padding-top:9px}
+.project .lesson{margin-bottom:0}
+.results-slide .back-cover,.results-slide .results-link{margin-top:18px}
+@media(min-width:901px){
+.results-slide,.about.introduction-slide{height:100svh;min-height:680px}
+}
+@media(max-width:900px){
+.results-slide{padding:45px 25px}
+.project h3{min-height:0}
+.project dl{gap:10px}
+.project dt,.project dd{margin:0}
+.project .lesson-label{padding-top:0}
+}
+</style><style>
+.tools-slide{min-height:100svh;padding:65px 6%;display:flex;align-items:center;background:radial-gradient(ellipse at 90% 80%,#ffbad3,transparent 60%),linear-gradient(115deg,#fff0f5,#ffe1eb 52%,#ffc5da)}
+.tools-inner{width:100%;max-width:1120px;margin:auto}.tools-slide .eyebrow{color:#803565;font-size:10px;letter-spacing:2.5px}
+.tools-slide h2{font:700 clamp(38px,4vw,55px)/1.15 Arial,sans-serif;color:#ce104c;margin:0 0 32px;letter-spacing:-1px}
+.tools-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.tool-group{grid-column:span 2;background:#fffafde8;border:1px solid #efbfd5;border-radius:20px;padding:23px}
+.tool-group:nth-child(n+4){grid-column:span 3}
+.tool-group-heading{display:flex;gap:12px;align-items:center}.tool-number{font-size:12px;color:#bc497a;font-weight:bold}
+.tool-group h3{font-size:16px;color:#803565;margin:0;line-height:1.4}.tool-group>p{font-size:13px;line-height:1.5;color:#806574;margin:10px 0 20px}
+.tool-row{display:flex;gap:22px;flex-wrap:wrap}.tool{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:11px;color:#2c2128;min-width:72px}
+.tool-icon{width:58px;height:58px;background:white;border-radius:14px;display:grid;place-items:center;box-shadow:0 5px 10px #8b41681a;padding:10px;transition:transform .2s}
+.tool-icon img{width:100%;height:100%;object-fit:contain}.tool:hover .tool-icon{transform:translateY(-5px)}
+.tool-letter{font-weight:bold;font-size:22px;color:#803565}.tool-icon>span{font-weight:bold;color:#803565}
+.tools-slide .back-cover{display:inline-block;margin-top:28px;color:#803565;font-size:13px;text-decoration:none}
+@media(max-width:950px){.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tool-group,.tool-group:nth-child(n+4){grid-column:span 1}.tool-group:last-child{grid-column:1/-1}}
+@media(max-width:600px){.tools-slide{padding:60px 22px}.tools-grid{grid-template-columns:1fr}.tool-group{padding:21px}.tool-row{gap:25px}}
+@media(prefers-reduced-motion:reduce){.tool-icon{transition:none}}
+</style><style>
+.framework-slide h2{margin-bottom:16px}
+.framework-hint{font-size:13px;line-height:1.5;color:#803565;margin:0 0 25px}
+.mobile-framework-hint{display:none}
+@media(hover:none){.desktop-framework-hint{display:none}.mobile-framework-hint{display:inline}}
+</style><style>
+.case-slide{min-height:100svh;padding:60px 6%;background:radial-gradient(ellipse at 90% 80%,#ffbad3,transparent 60%),linear-gradient(115deg,#fff0f5,#ffe1eb 52%,#ffc5da)}
+.case-inner{max-width:1120px;margin:auto}.case-slide .eyebrow{font-size:10px;color:#803565;letter-spacing:2.5px}
+.case-slide h2{font:700 clamp(36px,4vw,54px)/1.15 Arial,sans-serif;color:#ce104c;margin:0 0 16px;letter-spacing:-1px}
+.case-intro{font-size:14px;line-height:1.6;color:#803565;max-width:780px;margin:0 0 26px}
+.case-tabs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:23px}.case-tabs button{font-size:13px;padding:12px 18px;border:1px solid #e99bbb;color:#a52e63;background:#fff6fa}
+.case-tabs button[aria-selected=true]{background:#ce104c;color:white;border-color:#ce104c}
+.case-panel{border:1px solid #efbfd5;border-radius:22px;background:#fffafde8;padding:28px}.case-panel[hidden]{display:none}
+.case-top{display:flex;gap:25px;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid #efcadd}
+.case-sector{font-size:9px;letter-spacing:1.3px;color:#a33a69;margin:0 0 10px}.case-top h3{font-size:24px;color:#ce104c;margin:0;line-height:1.3}
+.case-meta{display:flex;flex-wrap:wrap;gap:7px;max-width:300px;justify-content:flex-end}.case-meta span{font-size:10px;color:#803565;background:#ffe5ef;padding:7px 10px;border-radius:20px}
+.case-overview{display:grid;grid-template-columns:1fr 1fr;gap:38px;margin-top:21px}
+.case-overview h4{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#96305d;margin:0 0 9px}
+.case-overview p,.case-overview li{font-size:14px;color:#241b21;line-height:1.65}.case-overview p{margin:0 0 20px}.case-overview ul{padding-left:18px;margin:0}.case-overview li{margin-bottom:6px}
+.case-lesson{display:flex;gap:22px;border-top:1px solid #efcadd;padding-top:17px;margin-top:15px;align-items:baseline}.case-lesson strong{font-size:11px;text-transform:uppercase;white-space:nowrap;color:#96305d}.case-lesson p{font-size:13px;line-height:1.6;color:#803565;margin:0}
+.case-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:23px}.case-actions a{font-size:12px;color:#96305d;text-decoration:none}.case-actions .case-primary{color:white;background:#ce104c;padding:13px 18px;border-radius:25px}.case-actions span{flex-basis:100%;font-size:10px;color:#8b657d;line-height:1.6}
+.case-slide .back-cover{display:inline-block;margin-top:25px;color:#803565;font-size:13px;text-decoration:none}.case-actions a:focus-visible{outline:3px solid #a88bc3;outline-offset:4px}
+@media(max-width:700px){.case-slide{padding:55px 22px}.case-panel{padding:22px}.case-top{flex-direction:column;align-items:flex-start}.case-meta{justify-content:flex-start;max-width:none}.case-overview{grid-template-columns:1fr;gap:5px}.case-top h3{font-size:22px}.case-lesson{flex-direction:column;gap:8px}.case-tabs{gap:9px}.case-tabs button{font-size:12px}.case-actions{gap:15px}}
+</style><style>
+.why-slide{min-height:100svh;padding:60px 6%;display:flex;align-items:center;background:radial-gradient(ellipse at 90% 80%,#ffbad3,transparent 60%),linear-gradient(115deg,#fff0f5,#ffe1eb 52%,#ffc5da)}
+.why-inner{width:100%;max-width:1120px;margin:auto}
+.why-slide .eyebrow{font-size:10px;color:#803565;letter-spacing:2.5px;margin:0 0 17px}
+.why-slide h2{font:700 clamp(36px,4vw,54px)/1.15 Arial,sans-serif;color:#ce104c;letter-spacing:-1px;margin:0 0 32px}
+.why-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.why-strength{position:relative;padding:25px 28px;background:#fffafde8;border:1px solid #efbfd5;border-radius:20px}
+.why-number{display:block;color:#bd668d;font-size:10px;font-weight:700;letter-spacing:1.5px;margin-bottom:13px}
+.why-strength h3{font-size:20px;line-height:1.35;color:#ce104c;margin:0 0 13px}
+.why-strength p{font-size:14px;line-height:1.75;color:#241b21;margin:0}
+.why-closing{font-size:clamp(17px,1.8vw,22px);font-weight:600;line-height:1.65;color:#803565;max-width:940px;text-align:center;margin:30px auto 0;padding:20px 25px;border-top:1px solid #e9acc8}
+.why-slide .back-cover{display:inline-block;margin-top:24px;color:#803565;font-size:13px;text-decoration:none}
+@media(max-width:700px){.why-slide{padding:55px 22px}.why-grid{grid-template-columns:1fr;gap:15px}.why-strength{padding:23px}.why-strength h3{font-size:19px}.why-closing{padding:20px 0;font-size:18px}}
+</style><style>
+:root{--pink-100:#ffe5ef;--pink-200:#ffc8dc;--pink-300:#f5acc9;--pink-400:#ee80ac;--pink-500:#ce104c;--pink-600:#ae174b;--pink-700:#803565;--card-bg:#fff8fbdc;--text-light:#8b657d;--shadow:0 6px 22px #a1487015}
+.nav{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:100;display:flex;flex-direction:column;gap:8px}
+.nav-dot{width:28px;height:28px;padding:0;border:0;background:transparent;position:relative;display:grid;place-items:center}
+.nav-dot:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--pink-200);border:2px solid var(--pink-400);transition:transform .2s}
+.nav-dot:hover:before,.nav-dot.active:before{background:var(--pink-500);transform:scale(1.3);border-color:var(--pink-600)}
+.nav-dot .tooltip{position:absolute;right:34px;top:50%;transform:translateY(-50%);background:var(--pink-700);color:white;padding:5px 10px;border-radius:6px;font-size:11px;white-space:nowrap;opacity:0;pointer-events:none}
+.nav-dot:hover .tooltip,.nav-dot:focus-visible .tooltip{opacity:1}
+.nav-arrows{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:100;display:flex;gap:12px;align-items:center}
+.nav-arrow,.gallery-toggle,.gallery-close{width:44px;height:44px;border-radius:50%;background:var(--card-bg);border:2px solid var(--pink-300);padding:0;display:grid;place-items:center;backdrop-filter:blur(10px);color:var(--pink-700);font-size:22px;transition:background .2s}
+.nav-arrow:hover,.gallery-toggle:hover,.gallery-close:hover{background:var(--pink-400);color:white}
+.nav-arrow:disabled{opacity:.35;cursor:default}
+.nav-counter{font-size:12px;color:var(--text-light);font-weight:600;background:var(--card-bg);padding:7px 13px;border-radius:20px;border:1px solid var(--pink-200);backdrop-filter:blur(10px)}
+.gallery-toggle{position:fixed;bottom:24px;right:25px;z-index:100}
+.gallery-toggle svg{width:20px;height:20px}
+.gallery-view{border:0;width:100%;max-width:none;height:100%;max-height:none;inset:0;margin:0;background:#fff0f5fa;padding:40px 5%;color:var(--pink-700)}
+.gallery-view::backdrop{background:#fff0f5ec;backdrop-filter:blur(10px)}
+.gallery-header{display:flex;justify-content:space-between;align-items:center;max-width:1250px;margin:0 auto 30px}.gallery-title{font-size:24px;font-weight:700;margin:0}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;max-width:1250px;margin:auto}
+.gallery-card{text-align:left;padding:0;background:var(--card-bg);border-radius:16px;overflow:hidden;border:2px solid var(--pink-100);transition:transform .2s;box-shadow:var(--shadow)}
+.gallery-card:hover{transform:translateY(-5px);border-color:var(--pink-400)}
+.gallery-card-preview{height:150px;background:linear-gradient(135deg,#ffe5ef,#f5acc9);display:flex;align-items:center;justify-content:center;position:relative}
+.gallery-card-number{position:absolute;top:12px;left:12px;background:var(--pink-500);color:white;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.gallery-card-icon{font-size:38px;color:#a73565;opacity:.7}.gallery-card-info{display:block;padding:17px}
+.gallery-card-title{display:block;font-size:15px;font-weight:700;color:var(--pink-700);margin-bottom:5px}.gallery-card-subtitle{display:block;font-size:12px;color:var(--text-light);line-height:1.5}
+.about.introduction-slide,.results-slide,.framework-slide,.tools-slide,.case-slide,.why-slide{padding-bottom:100px}
+@media(max-width:600px){.nav{right:3px}.nav-dot{width:22px;height:26px}.nav-arrows{bottom:15px;gap:8px}.gallery-toggle{right:15px;bottom:15px}.gallery-view{padding:25px 20px}.gallery-grid{grid-template-columns:1fr}.gallery-title{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.nav-dot:before,.gallery-card,.nav-arrow{transition:none}}
+</style><style>.introduction-slide h2{text-align:left}</style><style>
+.case-top{align-items:flex-start;gap:26px}
+.case-top>div:first-child{flex:1;min-width:0}
+.case-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-width:none;width:360px;flex-shrink:0}
+.case-metric{padding:11px 13px;border-radius:12px;background:#ffe7f0;border:1px solid #f4c9db;min-width:0}
+.case-meta .metric-label{display:block;font-size:9px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;color:#a34b74;background:transparent;border-radius:0;padding:0;margin-bottom:5px}
+.case-meta .metric-value{display:block;font-size:12px;font-weight:600;line-height:1.45;color:#65304f;background:transparent;border-radius:0;padding:0}
+@media(max-width:900px){.case-top{flex-direction:column}.case-meta{width:100%;grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.case-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.case-metric{padding:10px 12px}.case-meta .metric-value{font-size:12px}}
+</style><style>
+.case-top{align-items:center;gap:35px}
+.case-meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;width:335px;max-width:100%;padding:0 0 0 24px;border-left:1px solid #edc3d5}
+.case-metric{display:contents;background:none;border:0;border-radius:0;padding:0}
+.case-meta .metric-label{font-size:10px;font-weight:400;letter-spacing:0;text-transform:none;color:#94677f;margin:0;padding:7px 17px 7px 0;line-height:1.5}
+.case-meta .metric-value{font-size:12px;font-weight:500;line-height:1.5;color:#65304f;margin:0;padding:7px 0}
+.case-metric:not(:last-child) .metric-label,.case-metric:not(:last-child) .metric-value{border-bottom:1px solid #f1dbe5}
+@media(max-width:900px){
+.case-top{flex-direction:column;align-items:stretch;gap:21px}
+.case-meta{width:100%;grid-template-columns:75px minmax(0,1fr);border-left:0;border-top:1px solid #edc3d5;padding:10px 0 0}
+}
+@media(max-width:600px){
+.case-meta{grid-template-columns:70px minmax(0,1fr)}
+.case-meta .metric-label{padding:7px 12px 7px 0}
+.case-meta .metric-value{font-size:12px}
+}
+</style><style>
+/* Accommodate the expanded project narratives without clipping. */
+.results-slide{height:auto;min-height:100svh}
+.project h3{min-height:80px}
+@media(min-width:901px){.results-slide{height:auto;min-height:100svh}}
+@media(max-width:900px){.project h3{min-height:0}}
+</style><style>.project .project-role{margin:0;padding:10px 14px;background:#fce2ee;color:#803565;font-size:11px;line-height:1.5;font-weight:600;border-bottom:1px solid #efbfd5}</style><style id="tool-icon-fallbacks">
+.tool-icon{position:relative}.tool-icon img + .tool-fallback{display:none}
+.tool-fallback{display:grid;width:100%;height:100%;place-items:center;border-radius:8px;font:700 13px/1 Arial,sans-serif;letter-spacing:-.2px;color:#803565;background:#ffe5ef;text-align:center}
+</style><style>.framework-intro{font-size:15px;line-height:1.7;color:#65304f;max-width:860px;margin:0 0 12px}</style><style>.case-disclaimer{font-size:10px;line-height:1.5;color:#94677f;margin:8px 0 0;font-weight:600}</style><style id="portable-layout">
+.scene{--card-width:min(680px,77.44vw);--lanyard-extension:253px}
+.holder{aspect-ratio:1.91;min-height:0}
+@media(max-width:600px){.scene{--lanyard-extension:195px}.holder{min-height:calc(var(--card-width) / 1.91)}}
+@media(max-width:380px){.card-copy h2{font-size:21px}.job{font-size:10px}.summary{font-size:7px}.skills{font-size:6.5px;margin-bottom:8px}}
+</style><style id="tool-icon-normalize">.tool-icon{padding:9px}.tool-icon img{display:block}.tool-fallback-neutral{font:700 11px/1 Arial,sans-serif;color:#803565;background:#fce2ee;border:1px solid #efbfd5;border-radius:10px}</style><style id="download-layout-stability">
+/* Keep the downloaded document independent of the preview window size. */
+html{min-width:280px}
+.scene{--card-width:min(680px,calc((100vw - 40px)*.88))}
+.badge{max-width:none}
+.holder{min-height:calc(var(--card-width)/1.91);height:auto}
+.card-copy h2{font-size:clamp(20px,calc(var(--card-width)*.066),45px);overflow-wrap:normal}
+.job{font-size:clamp(9px,calc(var(--card-width)*.028),19px);margin-bottom:calc(var(--card-width)*.0294)}
+.skills{font-size:clamp(6px,calc(var(--card-width)*.0162),11px);white-space:normal;margin-bottom:calc(var(--card-width)*.0324)}
+.summary{font-size:clamp(7px,calc(var(--card-width)*.01765),12px)}
+.tools-inner,.case-inner,.framework-inner,.why-inner{min-width:0;width:100%}
+.tool-group,.case-panel,.phase,.why-strength{min-width:0}
+.tool-row{row-gap:22px}
+.tool{max-width:100%;text-align:center}
+.case-meta .metric-value,.case-actions{overflow-wrap:anywhere}
+.about.introduction-slide,.results-slide{height:auto;min-height:100svh}
+section{scroll-margin-top:0}
+</style><style id="badge-content-fit">
+/* Text determines the card height; reserve its full height in the scene. */
+#cover .holder{aspect-ratio:auto;height:auto;min-height:calc(var(--card-width)/1.91);overflow:visible;align-items:center}
+#cover .card-copy{min-width:0;overflow-wrap:break-word}
+#cover .card-copy h2{margin-bottom:9px}
+#cover .job{margin-bottom:14px}
+#cover .skills{margin-bottom:16px}
+#cover .summary{line-height:1.5;margin-bottom:0}
+#cover .scene{height:var(--scene-height,560px);flex-shrink:0}
+</style><style>
+#cover .masthead{visibility:visible}.masthead{height:65px;visibility:visible!important}.masthead .brand,.masthead .portfolio-label{visibility:hidden}
+#motion{position:relative;z-index:5;color:#803565;font-weight:700}.cover-resume{color:#803565;font-weight:700;padding:.6rem}.cover-bottom{padding-bottom:44px}
+#experience.results-slide{height:auto;min-height:100svh}.experience-copy{padding:1rem 1.1rem;color:#49263a;line-height:1.65}.experience-copy p{margin:0}.case-intro{max-width:72ch;color:#65304f;line-height:1.55}
+.case-actions details{min-width:0;max-width:100%;color:#65304f}.case-actions summary{cursor:pointer;font-weight:700}.artifact-links{columns:2;padding-left:1.25rem;line-height:1.55}.artifact-links a,.resume-slide a{color:#842954}.artifact-links li{break-inside:avoid}
+.tool-list{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}.tool-list li{border:1px solid #e9b5cf;border-radius:20px;padding:.35rem .65rem;color:#65304f}
+.resume-slide{min-height:100svh;padding:65px 6% 100px;background:radial-gradient(ellipse at 90% 80%,#ffbad3,transparent 60%),linear-gradient(115deg,#fff0f5,#ffe1eb 52%,#ffc5da);color:#49263a}.resume-inner{max-width:860px;margin:auto;background:#fff8fbdc;border:1px solid #d67da4;border-radius:15px;padding:clamp(18px,4vw,44px);line-height:1.6}.resume-inner h2{font:700 clamp(32px,4vw,52px)/1.12 Arial,sans-serif;letter-spacing:-1.5px;color:#ce104c;margin:0 0 12px}.resume-inner h3{color:#803565}.job{border-top:1px solid #ecc0d4;padding-top:10px;margin-top:14px}.resume-inner .job{font-family:Arial,sans-serif;font-size:inherit}.resume-inner .job p{margin:0 0 4px}.resume-inner .dates{color:#735267}.resume-inner .job ul{margin:.35rem 0 .8rem}.resume-inner button{color:#803565}
+[hidden]{display:none!important}.case-panel:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #803565;outline-offset:3px}
+@media(max-width:650px){.artifact-links{columns:1}.case-actions{display:block}.case-actions details{margin-top:1rem}#cover .skills{display:inline-block;font-size:9px;white-space:normal}#cover .summary{font-size:9px}.masthead{height:55px}}
+#cover{--badge-lift:105px}
+#cover .strap{height:calc(95px + var(--lanyard-extension) - var(--badge-lift))}
+#cover .ring{top:calc(81px + var(--lanyard-extension) - var(--badge-lift))}
+#cover .clip{top:calc(106px + var(--lanyard-extension) - var(--badge-lift))}
+#cover .badge{top:calc(141px + var(--lanyard-extension) - var(--badge-lift))}
+#cover .cover-bottom{margin-top:0;gap:5px}
+@media(min-width:800px){#cover .card-copy h2{font-size:clamp(28px,4vw,39px)}}
+@media(max-width:650px){#cover{--badge-lift:48px}}
+@media print{body{background:white}body>*:not(#resume){display:none!important}#resume{background:white;padding:0}.resume-inner{padding:0;border:0;color:black}.resume-inner button{display:none}.resume-inner .job{break-inside:avoid}}
+</style></head><body><header class="masthead"><a class="brand" href="#">Grace Whitmore</a><span class="portfolio-label">PROJECT MANAGEMENT PORTFOLIO</span><button type="button" id="motion" aria-pressed="false">Pause motion</button></header><main id="cover"><div class="intro"><h1>Grace Whitmore</h1><p class="portfolio-subtitle">PROJECT MANAGER PORTFOLIO</p></div>
+<div class="scene" aria-label="Grace Whitmore's horizontal ID card dangling from a white lanyard">
+<div class="rig">
+<div class="strap" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div><div class="clip" aria-hidden="true"></div>
+<div class="badge"><div class="tab" aria-hidden="true"></div><div class="holder"><div class="portrait"><img draggable="false" src="badge-portrait.jpg" alt="Grace Whitmore"><div class="barcode" aria-hidden="true"></div></div><div class="card-copy"><h2>Grace Whitmore</h2><p class="job">Project Manager</p><p class="skills">Healthcare IT · Software Implementation · Project Delivery</p><p class="summary">Computer Science graduate with experience in infrastructure migrations, Epic EHR workflows, and pharmacy operations analysis. I turn requirements into delivery plans and follow them through testing, sign-off, and handoff.</p></div></div></div>
 </div>
-</header>
-<main class="wrap" id="main">
-<section class="section" id="experience">
-<h2>Selected work experience</h2>
-<div class="cards">
-<article class="card"><h3>IT project delivery</h3><p><strong>K2 Services</strong></p><p>I tracked 34 milestones across two law-firm infrastructure migrations and monitored engineering hours and expenditures against $180,000 in approved budgets. I worked with engineering and client IT to resolve missing access requirements before testing and built SharePoint templates that cut weekly status package preparation from 90 to 60 minutes.</p></article>
-<article class="card"><h3>Clinical systems</h3><p><strong>Central Michigan University</strong></p><p>I translated clinical and IT requirements into issue logs and user acceptance testing (UAT) checklists for Epic EHR workflow enhancements. Mapping the registration workflow in Visio revealed redundant verification steps. After the procedure was revised, repeat administrative reviews declined from 18% to 14%.</p></article>
-<article class="card"><h3>Pharmacy operations</h3><p><strong>Walmart Health &amp; Wellness</strong></p><p>I analyzed three months of prescription-processing exceptions across six pharmacy locations. The records showed recurring escalation delays, which I used to recommend standardized handling procedures for regional operations review.</p></article>
-</div></section>
-<section class="section" id="case-studies">
-<h2>Selected case studies</h2>
-<p>These simulated academic projects show how I make delivery decisions and document the work. Each case identifies the targets or projections for the scenario.</p>
-<article class="case" id="remote-patient-monitoring">
-<h3>Remote Patient Monitoring Platform</h3>
-<p class="meta">Healthcare IT · 22 weeks · $398,000</p>
-<p><strong>The challenge.</strong> Cedarline Health System needed to connect home monitoring devices, a patient app, a nurse dashboard, and the EHR across three clinics. An earlier pilot had seen low adoption. The rollout needed to make setup manageable for patients and include privacy review before each clinic went live.</p>
-<p><strong>My role.</strong> I managed the rollout plan, tracked risks and dependencies, and coordinated nursing, IT, privacy, training, and the device vendor. I built a privacy gate into each clinic’s launch schedule and used the weekly steering meeting to bring decisions to the sponsor.</p>
-<p><strong>The decision.</strong> In the first UAT round, patients completed tasks unaided about 75% of the time and nurses about 80%, against a 90% pass mark. I logged 11 usability issues and presented options to launch on schedule, cut nurse dashboard scope, or delay and fix the setup flow. The sponsor approved a two-week extension with no scope cut, using $14,800 of the $36,200 contingency (DEC-001). The team retested the fixes before the first clinic went live.</p>
-<p><strong>Targets.</strong> Onboard 150 patients, reach at least 70% weekly use, reduce manual nurse check-in calls by 25%, and record zero privacy incidents.</p>
-<p><strong>What I learned.</strong> Set the UAT pass mark ahead of testing and plan for patient onboarding from the start. That gives the sponsor a clear basis for a launch decision.</p>
-<a class="primary-link" href="https://drive.google.com/file/d/13gIKkTXUj8uKNmHDvkw1BrF2IvbSAdgh/view">Read the remote patient monitoring case study (PDF)</a>
-<details><summary>Remote patient monitoring artifacts</summary><ul class="artifact-links">
+</div>
+<div class="cover-bottom"><a class="cta" href="#experience">Explore My Portfolio <span class="button-arrow" aria-hidden="true">→</span></a><a class="cover-resume" href="#resume">View Résumé</a></div>
+</main><section id="experience" class="results-slide"><div class="results-inner"><h2>Selected work experience</h2><div class="project-grid"><article class="project"><h3>IT project delivery</h3><p class="project-role">K2 Services</p><div class="experience-copy"><p>I tracked 34 milestones across two law-firm infrastructure migrations and monitored engineering hours and expenditures against $180,000 in approved budgets. I worked with engineering and client IT to resolve missing access requirements before testing and built SharePoint templates that cut weekly status package preparation from 90 to 60 minutes.</p></div></article><article class="project"><h3>Clinical systems</h3><p class="project-role">Central Michigan University</p><div class="experience-copy"><p>I translated clinical and IT requirements into issue logs and user acceptance testing (UAT) checklists for Epic EHR workflow enhancements. Mapping the registration workflow in Visio revealed redundant verification steps. After the procedure was revised, repeat administrative reviews declined from 18% to 14%.</p></div></article><article class="project"><h3>Pharmacy operations</h3><p class="project-role">Walmart Health &amp; Wellness</p><div class="experience-copy"><p>I analyzed three months of prescription-processing exceptions across six pharmacy locations. The records showed recurring escalation delays, which I used to recommend standardized handling procedures for regional operations review.</p></div></article></div></div></section><section id="case-studies" class="case-slide" aria-labelledby="case-title"><div class="case-inner"><p class="eyebrow">ACADEMIC CASE STUDIES</p><h2 id="case-title">Case Studies</h2><p class="case-intro">These simulated academic projects show how I make delivery decisions and document the work. Each case identifies the targets or projections for the scenario.</p><div class="case-tabs" role="tablist" aria-label="Choose a case study"><button id="tab-remote-patient-monitoring" type="button" role="tab" aria-selected="true" aria-controls="remote-patient-monitoring" tabindex="0">Remote Patient Monitoring Platform</button><button id="tab-ai-document-processing" type="button" role="tab" aria-selected="false" aria-controls="ai-document-processing" tabindex="-1">AI Document Processing Pilot</button><button id="tab-microloan-platform" type="button" role="tab" aria-selected="false" aria-controls="microloan-platform" tabindex="-1">Microloan Platform Launch</button></div><article id="remote-patient-monitoring" class="case-panel" role="tabpanel" aria-labelledby="tab-remote-patient-monitoring" tabindex="0"><div class="case-top"><div><p class="case-sector">Healthcare IT</p><h3>Remote Patient Monitoring Platform</h3></div><div class="case-meta"><div class="case-metric"><span class="metric-label">Timeline</span><span class="metric-value">22 weeks</span></div><div class="case-metric"><span class="metric-label">Budget</span><span class="metric-value">$398,000</span></div><div class="case-metric"><span class="metric-label">Team</span><span class="metric-value">5-person delivery team, 8 client leads</span></div></div></div><div class="case-overview"><div><h4>The challenge</h4><p>Cedarline Health System needed to connect home monitoring devices, a patient app, a nurse dashboard, and the EHR across three clinics. An earlier pilot had seen low adoption. The rollout needed to make setup manageable for patients and include privacy review before each clinic went live.</p><h4>My role</h4><p>I managed the rollout plan, tracked risks and dependencies, and coordinated nursing, IT, privacy, training, and the device vendor. I built a privacy gate into each clinic’s launch schedule and used the weekly steering meeting to bring decisions to the sponsor.</p></div><div><h4>The decision</h4><p>In the first UAT round, patients completed tasks unaided about 75% of the time and nurses about 80%, against a 90% pass mark. I logged 11 usability issues and presented options to launch on schedule, cut nurse dashboard scope, or delay and fix the setup flow. The sponsor approved a two-week extension with no scope cut, using $14,800 of the $36,200 contingency (DEC-001). The team retested the fixes before the first clinic went live.</p><h4>Targets</h4><p>Onboard 150 patients, reach at least 70% weekly use, reduce manual nurse check-in calls by 25%, and record zero privacy incidents.</p></div></div><div class="case-lesson"><strong>What I learned</strong><p>Set the UAT pass mark ahead of testing and plan for patient onboarding from the start. That gives the sponsor a clear basis for a launch decision.</p></div><div class="case-actions"><a class="case-primary" href="https://drive.google.com/file/d/13gIKkTXUj8uKNmHDvkw1BrF2IvbSAdgh/view">Read the remote patient monitoring case study (PDF)</a><details><summary>Remote patient monitoring artifacts</summary><ul class="artifact-links">
 <li><a href="https://drive.google.com/file/d/1lhiMRPdPcySWA0vV4uP18LW9T3-Pc5pH/view">Project Brief</a></li>
 <li><a href="https://drive.google.com/file/d/1XBobASDP02pCqVJZiRej7Fz-w-QiUKpm/view">Stakeholder, Communication &amp; RACI</a></li>
 <li><a href="https://drive.google.com/file/d/1EN5sCc5KUJkbmYJZq5MP0vCVG2XEX8FI/view">RAID Log</a></li>
 <li><a href="https://drive.google.com/file/d/1hiKIfmwIx_QjFI51y-jSIV8cYp_xgUGV/view">Phased Rollout Timeline</a></li>
 <li><a href="https://drive.google.com/file/d/124LIh7JAAH-YD-fyZtyPPqdGYXJrXKtF/view">Testing &amp; Launch Readiness</a></li>
 <li><a href="https://drive.google.com/file/d/1Ew0M3s1LV1M5z2vEU_6YTeEMj_0E5wlO/view">Decision &amp; Change Log</a></li>
-</ul></details></article>
-<article class="case" id="ai-document-processing">
-<h3>AI Document Processing Pilot</h3>
-<p class="meta">Operations and software implementation · 10 weeks revised to 12 · $142,000</p>
-<p><strong>The challenge.</strong> Alderwood Supply Group manually entered data from about 2,400 invoices and contracts each month. Leadership wanted evidence that AI extraction could reduce handling time while protecting vendor banking data.</p>
-<p><strong>My role.</strong> I managed the pilot from kick-off to closure, reporting to Priya Raman, Director of Operations and project sponsor. I measured the manual baseline, designed UAT scenarios, tracked accuracy across test cycles, and prepared the go/no-go pack for her decision.</p>
-<p><strong>The decision.</strong> In week four, raw extraction accuracy for scanned invoices was 82% against a 90% benchmark. I flagged the gap in the project dashboard the same day. The sponsor approved human review for low-confidence fields, adding two weeks and using $11,400 of contingency.</p>
-<p><strong>Targets and projections.</strong> The pilot targeted 90% field accuracy after human review, 50% less manual handling time, and zero sensitive-data incidents. After adding human review, the team projected 94% field accuracy and about 55% less handling time. The test plan called for reporting raw accuracy separately and agreeing on rollback criteria before rollout.</p>
-<p><strong>What I learned.</strong> Define what happens when extraction falls below the accuracy threshold, including who reviews exceptions and when to roll back.</p>
-<a class="primary-link" href="https://drive.google.com/file/d/1iu_PctQFEs_Vj8ADDcFcACwxKaBxzAaq/view">Read the AI document processing case study (PDF)</a>
-<details><summary>AI document processing artifacts</summary><ul class="artifact-links">
+</ul></details></div></article><article id="ai-document-processing" class="case-panel" role="tabpanel" aria-labelledby="tab-ai-document-processing" tabindex="0" hidden><div class="case-top"><div><p class="case-sector">Operations and software implementation</p><h3>AI Document Processing Pilot</h3></div><div class="case-meta"><div class="case-metric"><span class="metric-label">Timeline</span><span class="metric-value">10 weeks revised to 12</span></div><div class="case-metric"><span class="metric-label">Budget</span><span class="metric-value">$142,000</span></div><div class="case-metric"><span class="metric-label">Team</span><span class="metric-value">PM reporting to the sponsor, 5 client leads, 6 reviewers</span></div></div></div><div class="case-overview"><div><h4>The challenge</h4><p>Alderwood Supply Group manually entered data from about 2,400 invoices and contracts each month. Leadership wanted evidence that AI extraction could reduce handling time while protecting vendor banking data.</p><h4>My role</h4><p>I managed the pilot from kick-off to closure, reporting to Priya Raman, Director of Operations and project sponsor. I measured the manual baseline, designed UAT scenarios, tracked accuracy across test cycles, and prepared the go/no-go pack for her decision.</p></div><div><h4>The decision</h4><p>In week four, raw extraction accuracy for scanned invoices was 82% against a 90% benchmark. I flagged the gap in the project dashboard the same day. The sponsor approved human review for low-confidence fields, adding two weeks and using $11,400 of contingency.</p><h4>Targets and projections</h4><p>The pilot targeted 90% field accuracy after human review, 50% less manual handling time, and zero sensitive-data incidents. After adding human review, the team projected 94% field accuracy and about 55% less handling time. The test plan called for reporting raw accuracy separately and agreeing on rollback criteria before rollout.</p></div></div><div class="case-lesson"><strong>What I learned</strong><p>Define what happens when extraction falls below the accuracy threshold, including who reviews exceptions and when to roll back.</p></div><div class="case-actions"><a class="case-primary" href="https://drive.google.com/file/d/1iu_PctQFEs_Vj8ADDcFcACwxKaBxzAaq/view">Read the AI document processing case study (PDF)</a><details><summary>AI document processing artifacts</summary><ul class="artifact-links">
 <li><a href="https://drive.google.com/file/d/1yL2VVw1UQ5Axmm_sB050bPpuOhE0XvE_/view">Project Brief &amp; RACI</a></li>
 <li><a href="https://drive.google.com/file/d/15FcX9nop4KFvrFB7UiL2OHRTUcGP8d92/view">Project Timeline</a></li>
 <li><a href="https://drive.google.com/file/d/1gtPjYVIchCz-tKGy9jx1eRO3qCGx125Y/view">RAID Log</a></li>
 <li><a href="https://drive.google.com/file/d/1NJRUoL7wlX4LjptAtcgIgkH2PWAOBBoa/view">Decision &amp; Change Log</a></li>
 <li><a href="https://drive.google.com/file/d/1MA58srBF-pmtDpusmp8d1UlLAp-8hpPN/view">Project Health Dashboard</a></li>
 <li><a href="https://drive.google.com/file/d/1rZIHih3hWxowKvrsdmthZPxEzlomjt4m/view">Testing &amp; Go/No-Go</a></li>
-</ul></details></article>
-<article class="case" id="microloan-platform">
-<h3>Microloan Platform Launch</h3>
-<p class="meta">Regulated software delivery · 16 weeks · $520,000</p>
-<p><strong>The challenge.</strong> Brightpath Microcredit’s first launch stalled because scope, ownership, and acceptance criteria were unresolved. The relaunch had a fixed partner bank window and needed to meet identity verification and anti-money-laundering requirements.</p>
-<p><strong>My role.</strong> I drafted the project charter and governance plan, managed the scope baseline and change log, and ran weekly compliance checkpoints. I used a submission checklist to confirm what had to be ready for review.</p>
-<p><strong>The decision.</strong> Compliance determined that referral bonuses needed a separate review that could finish only after the week 11 submission deadline. I compared three options with the sponsor. The sponsor deferred the feature to Phase 2, protecting the launch window and shifting $38,000 of planned effort (CR-002).</p>
-<p><strong>Targets.</strong> Soft-launch to 100 borrowers in week 16, pass compliance review on the first submission, avoid rework from scope disputes, and verify 90% of applicants in under three minutes.</p>
-<p><strong>What I learned.</strong> Agree on acceptance criteria and decision ownership early so the team can assess a late change against a shared baseline.</p>
-<a class="primary-link" href="https://drive.google.com/file/d/1YveS_iGDLP84pm1bHy6Nd5nA2eOJuxZj/view">Read the microloan platform case study (PDF)</a>
-<details><summary>Microloan platform artifacts</summary><ul class="artifact-links">
+</ul></details></div></article><article id="microloan-platform" class="case-panel" role="tabpanel" aria-labelledby="tab-microloan-platform" tabindex="0" hidden><div class="case-top"><div><p class="case-sector">Regulated software delivery</p><h3>Microloan Platform Launch</h3></div><div class="case-meta"><div class="case-metric"><span class="metric-label">Timeline</span><span class="metric-value">16 weeks</span></div><div class="case-metric"><span class="metric-label">Budget</span><span class="metric-value">$520,000</span></div><div class="case-metric"><span class="metric-label">Team</span><span class="metric-value">4-person delivery team, 7 client leads, 1 vendor</span></div></div></div><div class="case-overview"><div><h4>The challenge</h4><p>Brightpath Microcredit’s first launch stalled because scope, ownership, and acceptance criteria were unresolved. The relaunch had a fixed partner bank window and needed to meet identity verification and anti-money-laundering requirements.</p><h4>My role</h4><p>I drafted the project charter and governance plan, managed the scope baseline and change log, and ran weekly compliance checkpoints. I used a submission checklist to confirm what had to be ready for review.</p></div><div><h4>The decision</h4><p>Compliance determined that referral bonuses needed a separate review that could finish only after the week 11 submission deadline. I compared three options with the sponsor. The sponsor deferred the feature to Phase 2, protecting the launch window and shifting $38,000 of planned effort (CR-002).</p><h4>Targets</h4><p>Soft-launch to 100 borrowers in week 16, pass compliance review on the first submission, avoid rework from scope disputes, and verify 90% of applicants in under three minutes.</p></div></div><div class="case-lesson"><strong>What I learned</strong><p>Agree on acceptance criteria and decision ownership early so the team can assess a late change against a shared baseline.</p></div><div class="case-actions"><a class="case-primary" href="https://drive.google.com/file/d/1YveS_iGDLP84pm1bHy6Nd5nA2eOJuxZj/view">Read the microloan platform case study (PDF)</a><details><summary>Microloan platform artifacts</summary><ul class="artifact-links">
 <li><a href="https://drive.google.com/file/d/1atycE2tmuEb911QggLh5N5UtXg5qjJz4/view">Charter, Governance &amp; Scope</a></li>
 <li><a href="https://drive.google.com/file/d/1oX4_r7tEvLhKSpJDQyF5867lXtgh8Xp4/view">RACI</a></li>
 <li><a href="https://drive.google.com/file/d/14G3hdNwoy__GUB0m2yYfKjcto5gFuTb-/view">Acceptance Criteria Matrix</a></li>
@@ -88,16 +386,8 @@
 <li><a href="https://drive.google.com/file/d/1ms3vsBORGFPRZYUB8r92F7oKF3uTLofK/view">Decision &amp; Change Log</a></li>
 <li><a href="https://drive.google.com/file/d/1MxHpGHuwGwylTWC9_l0ychjFBjRVefzy/view">Compliance Readiness</a></li>
 <li><a href="https://drive.google.com/file/d/1juDdJVumi5cblSgDL-nvhzXhwPl_mbkV/view">Budget &amp; Forecast Tracker</a></li>
-</ul></details></article>
-</section>
-<section class="section" id="approach"><h2>How I work</h2><ol class="process">
-<li><strong>Discover and align.</strong> Confirm the business need, scope, decision-makers, and acceptance criteria.</li>
-<li><strong>Plan and organize.</strong> Build the schedule around milestones, dependencies, owners, and review windows.</li>
-<li><strong>Coordinate and monitor.</strong> Track risks, defects, decisions, and spend. Bring options and a recommendation to the person who can act.</li>
-<li><strong>Launch and hand off.</strong> Check readiness against agreed criteria and confirm who owns training, documentation, and follow-up.</li>
-</ol></section>
-<section class="section resume" id="resume">
-<h2>Résumé</h2>
+</ul></details></div></article></div></section><section id="framework" class="framework-slide"><div class="framework-inner"><p class="eyebrow">HOW I WORK</p><h2>My Project Delivery Framework</h2><p class="framework-hint">Discover &amp; Align &rarr; Plan &amp; Organize &rarr; Coordinate &amp; Monitor &rarr; Launch, Transition &amp; Improve</p><div class="phases"><details class="phase" name="delivery-framework"><summary><span class="phase-heading"><strong>Discover &amp; Align</strong><span>Do we understand what we&#39;re actually doing?</span></span><span class="phase-plus" aria-hidden="true">+</span></summary><div class="phase-detail"><p>Confirm the business need, scope, decision-makers, and acceptance criteria.</p></div></details><details class="phase" name="delivery-framework"><summary><span class="phase-heading"><strong>Plan &amp; Organize</strong><span>How are we going to deliver it?</span></span><span class="phase-plus" aria-hidden="true">+</span></summary><div class="phase-detail"><p>Build the schedule around milestones, dependencies, owners, and review windows.</p></div></details><details class="phase" name="delivery-framework"><summary><span class="phase-heading"><strong>Coordinate &amp; Monitor</strong><span>Are we staying on track?</span></span><span class="phase-plus" aria-hidden="true">+</span></summary><div class="phase-detail"><p>Track risks, defects, decisions, and spend. Bring options and a recommendation to the person who can act.</p></div></details><details class="phase" name="delivery-framework"><summary><span class="phase-heading"><strong>Launch, Transition &amp; Improve</strong><span>Is it ready to operate successfully?</span></span><span class="phase-plus" aria-hidden="true">+</span></summary><div class="phase-detail"><p>Check readiness against agreed criteria and confirm who owns training, documentation, and follow-up.</p></div></details></div></div></section><section id="tools" class="tools-slide"><div class="tools-inner"><h2>Tools &amp; Platforms</h2><div class="tools-grid"><article class="tool-group"><h3>Planning &amp; scheduling</h3><ul class="tool-list"><li>Microsoft Project</li><li>Smartsheet</li><li>ServiceNow PPM</li></ul></article><article class="tool-group"><h3>Delivery &amp; defects</h3><ul class="tool-list"><li>Jira</li></ul></article><article class="tool-group"><h3>Documentation &amp; workflows</h3><ul class="tool-list"><li>SharePoint</li><li>Visio</li></ul></article><article class="tool-group"><h3>Reporting &amp; analysis</h3><ul class="tool-list"><li>Excel</li><li>Power BI</li></ul></article><article class="tool-group"><h3>Clinical systems</h3><ul class="tool-list"><li>Epic EHR</li></ul></article></div></div></section><section class="resume-slide" id="resume">
+<div class="resume-inner"><h2>Résumé</h2><button type="button" id="print-resume">Print résumé</button>
 <p><strong>Grace Whitmore</strong> · Lansing, MI · <a href="mailto:grace.cwhitmore@gmail.com">grace.cwhitmore@gmail.com</a></p>
 <p>Project management professional with a B.S. in Computer Science and experience in enterprise IT migrations, software implementation, Epic EHR workflows, and pharmacy operations analytics.</p>
 <h3>Professional experience</h3>
@@ -109,8 +399,129 @@
 <div class="job"><p><strong>Events &amp; Programs Coordinator · CS Girlies</strong></p><p class="dates">August 2025–Present</p><ul><li>Led 12 technical workshops and career-development events serving more than 200 attendees.</li><li>Centralized registration and feedback, reducing manual reconciliation and reporting time by 35%.</li></ul></div>
 <h3>Skills and tools</h3><p>Scheduling, budget tracking, risk and issue management, change control, UAT, defect tracking, deployment readiness, and operational handoffs. Microsoft Project, Smartsheet, ServiceNow PPM, Jira, SharePoint, Visio, Excel, and Power BI.</p>
 <h3>Education and credentials</h3><ul><li>B.S. in Computer Science, Central Michigan University · May 2026</li><li>Google Project Management Professional Certificate · 2026</li><li>CAPM candidate, Project Management Institute · Exam scheduled for February 2027</li></ul>
-</section>
-</main>
-<footer><div class="wrap"><p><strong>Grace Whitmore</strong> · Lansing, MI · <a href="mailto:grace.cwhitmore@gmail.com">Email Grace</a></p></div></footer>
-</body>
-</html>
+</div></section><div id="nav" hidden="" aria-hidden="true"></div>
+<div class="nav-arrows" aria-label="Section navigation"><button type="button" class="nav-arrow" id="prevSlide" aria-label="Previous slide" disabled="">‹</button><span class="nav-counter" id="navCounter" aria-live="polite">1 / 6</span><button type="button" class="nav-arrow" id="nextSlide" aria-label="Next slide">›</button></div>
+<button type="button" class="gallery-toggle" id="galleryToggle" aria-label="Open portfolio overview" title="Portfolio overview (G)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></button>
+<dialog class="gallery-view" id="galleryView" aria-labelledby="galleryTitle"><div class="gallery-header"><h2 class="gallery-title" id="galleryTitle">Portfolio Overview</h2><button type="button" class="gallery-close" id="galleryClose" aria-label="Close overview">×</button></div><div class="gallery-grid" id="galleryGrid"></div></dialog><script>
+(function(){
+const tabs=Array.from(document.querySelectorAll('.case-tabs [role="tab"]'));
+function select(tab){tabs.forEach(t=>{const chosen=t===tab;t.setAttribute('aria-selected',String(chosen));t.tabIndex=chosen?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!chosen;});}
+tabs.forEach((tab,index)=>{
+tab.addEventListener('click',()=>select(tab));
+tab.addEventListener('keydown',event=>{
+let next;
+if(event.key==='ArrowRight')next=(index+1)%tabs.length;
+if(event.key==='ArrowLeft')next=(index+tabs.length-1)%tabs.length;
+if(event.key==='Home')next=0;
+if(event.key==='End')next=tabs.length-1;
+if(next!==undefined){event.preventDefault();select(tabs[next]);tabs[next].focus();}
+});
+});
+})();
+</script><script>
+(function(){
+function setupFramework(){
+const cards=Array.from(document.querySelectorAll('#framework details.phase'));
+if(!cards.length)return;
+let pinned=null;
+function openOnly(card){cards.forEach(item=>{item.open=item===card;});}
+cards.forEach(card=>{
+const heading=card.querySelector('summary');
+card.open=false;
+card.setAttribute('name','delivery-framework');
+card.addEventListener('mouseenter',()=>openOnly(card));
+card.addEventListener('mouseleave',()=>openOnly(pinned));
+card.addEventListener('click',event=>{
+event.preventDefault();
+pinned=pinned===card?null:card;
+openOnly(pinned);
+});
+card.addEventListener('keydown',event=>{
+if(event.key==='Escape'){pinned=null;openOnly(null);heading.focus();}
+});
+});
+}
+if(document.readyState==='loading'){
+document.addEventListener('DOMContentLoaded',setupFramework,{once:true});
+}else{setupFramework();}
+})();
+</script><script>
+(function(){
+const data=[
+{id:'cover',title:'Cover',subtitle:'Grace Whitmore — Project Manager Portfolio',icon:'01'},
+{id:'experience',title:'Experience',subtitle:'Selected Work Experience',icon:'02'},
+{id:'case-studies',title:'Case Studies',subtitle:'Project Simulations',icon:'02'},
+{id:'framework',title:'How I Work',subtitle:'My Project Delivery Framework',icon:'03'},
+{id:'tools',title:'Tools I Use',subtitle:'My Toolkit',icon:'04'},
+{id:'resume',title:'Résumé',subtitle:'Experience and Credentials',icon:'06'}
+];
+const slides=data.map(s=>document.getElementById(s.id));
+const nav=document.getElementById('nav'),grid=document.getElementById('galleryGrid'),gallery=document.getElementById('galleryView');
+const prev=document.getElementById('prevSlide'),next=document.getElementById('nextSlide'),counter=document.getElementById('navCounter');
+let current=0,scheduled=false,lastOverflow='';
+const dots=[];
+function update(index){current=index;dots.forEach((dot,i)=>{dot.classList.toggle('active',i===index);if(i===index)dot.setAttribute('aria-current','step');else dot.removeAttribute('aria-current')});counter.textContent=(index+1)+' / '+slides.length;prev.disabled=index===0;next.disabled=index===slides.length-1}
+function go(index){if(index<0||index>=slides.length)return;update(index);try{history.replaceState(null,'','#'+data[index].id)}catch{};slides[index].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})}
+data.forEach((s,i)=>{
+const dot=document.createElement('button');dot.type='button';dot.className='nav-dot';dot.setAttribute('aria-label',s.title);const label=document.createElement('span');label.className='tooltip';label.textContent=s.title;dot.append(label);dot.onclick=()=>go(i);nav.append(dot);dots.push(dot);
+const card=document.createElement('button');card.type='button';card.className='gallery-card';card.innerHTML='<span class="gallery-card-preview"><span class="gallery-card-number">'+(i+1)+'</span><span class="gallery-card-icon" aria-hidden="true">'+(i+1)+'</span></span><span class="gallery-card-info"><span class="gallery-card-title">'+s.title+'</span><span class="gallery-card-subtitle">'+s.subtitle+'</span></span>';
+card.onclick=()=>{gallery.close();go(i);document.getElementById('galleryToggle').focus({preventScroll:true})};grid.append(card);
+});
+function openGallery(){lastOverflow=document.body.style.overflow;document.body.style.overflow='hidden';gallery.showModal()}
+gallery.addEventListener('close',()=>{document.body.style.overflow=lastOverflow});
+document.getElementById('galleryToggle').onclick=openGallery;document.getElementById('galleryClose').onclick=()=>gallery.close();
+prev.onclick=()=>go(current-1);next.onclick=()=>go(current+1);
+function track(){const point=innerHeight*.35;let index=0;slides.forEach((slide,i)=>{if(slide.getBoundingClientRect().top<=point)index=i});update(index);scheduled=false}
+addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(track)}},{passive:true});
+addEventListener('resize',track);
+document.addEventListener('keydown',event=>{
+if(gallery.open||event.ctrlKey||event.metaKey||event.altKey)return;
+if(event.target.closest('button,a,input,textarea,select,summary,[contenteditable]'))return;
+if(event.key==='ArrowRight'){event.preventDefault();go(current+1)}
+else if(event.key==='ArrowLeft'){event.preventDefault();go(current-1)}
+else if(event.key.toLowerCase()==='g'){event.preventDefault();openGallery()}
+});
+track();
+})();
+</script><script>
+(()=>{
+const scene=document.querySelector('.scene'),rig=document.querySelector('.rig'),badge=document.querySelector('.badge'),toggle=document.getElementById('motion');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let angle=reduced.matches?0:0.035,velocity=0,paused=reduced.matches,dragging=false,lastX=0,lastTime=0,previous=0,clock=0;
+function size(){
+scene.style.setProperty('--card-width',Math.min(680,scene.clientWidth*.88)+'px');
+const extension=scene.getBoundingClientRect().top+window.scrollY;
+scene.style.setProperty('--lanyard-extension',extension+'px');
+const cardTop=parseFloat(getComputedStyle(rig).top)+parseFloat(getComputedStyle(badge).top);
+const needed=Math.ceil(cardTop+badge.offsetHeight+44);
+scene.style.setProperty('--scene-height',needed+'px');
+}
+if('ResizeObserver' in window){const observer=new ResizeObserver(size);observer.observe(scene);observer.observe(badge);}
+document.fonts?.ready.then(size);
+addEventListener('resize',size,{passive:true});
+addEventListener('load',size,{once:true});size();
+function labels(){if(!toggle)return;toggle.textContent=paused?'Resume motion':'Pause motion';toggle.setAttribute('aria-pressed',String(paused))}
+labels();
+if(toggle)toggle.onclick=()=>{paused=!paused;labels()};
+
+reduced.addEventListener('change',e=>{paused=e.matches;if(paused){angle=0;velocity=0}labels()});
+badge.addEventListener('pointerdown',e=>{dragging=true;badge.setPointerCapture(e.pointerId);lastX=e.clientX;lastTime=e.timeStamp});
+badge.addEventListener('pointermove',e=>{
+if(!dragging)return;
+const dt=Math.max(.008,(e.timeStamp-lastTime)/1000),dx=e.clientX-lastX;
+angle=Math.max(-.22,Math.min(.22,angle-dx/850));
+velocity=Math.max(-.55,Math.min(.55,-dx/850/dt));
+lastX=e.clientX;lastTime=e.timeStamp;
+});
+function release(){dragging=false}
+badge.addEventListener('pointerup',release);badge.addEventListener('pointercancel',release);badge.addEventListener('lostpointercapture',release);
+function frame(now){
+const dt=Math.min(.033,(now-previous)/1000||.016);previous=now;
+if(!paused&&!dragging){clock+=dt;velocity+=(-angle*3.2-velocity*.85+Math.sin(clock*1.6)*.032)*dt;angle+=velocity*dt}
+rig.style.transform='rotate('+angle+'rad)';
+badge.style.transform='rotate('+(-angle*.88)+'rad)';
+requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script><script>document.getElementById('print-resume').addEventListener('click',()=>window.print());</script></body></html>
