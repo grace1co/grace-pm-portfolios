@@ -373,6 +373,17 @@ section{scroll-margin-top:0}
 .cover-workspace{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
 .cover-panel{min-width:0;border:1px solid #fff9;border-radius:16px;background:#fff9fc;box-shadow:0 14px 24px #842b5040;overflow:hidden}
 .cover-timeline{grid-column:1/-1}
+.cover-window-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:8px 10px;background:linear-gradient(#fbf8fa,#eee8ed);border-bottom:1px solid #ddd0d9;color:#442938;font-size:12px;line-height:1.2}
+.cover-window-lights{display:flex;gap:4px}
+.cover-window-lights span{width:8px;height:8px;border-radius:50%;background:var(--light);box-shadow:inset 0 0 0 1px #0002}
+.cover-window-lights span:nth-child(1){--light:#ff5f57}
+.cover-window-lights span:nth-child(2){--light:#febc2e}
+.cover-window-lights span:nth-child(3){--light:#28c840}
+.cover-window-name{font-weight:700;overflow-wrap:anywhere}
+.cover-window-app{color:#65525e;font-size:10px}
+.cover-window-toolbar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:6px 10px;background:#f9f5f8;border-bottom:1px solid #eadde6;color:#604955;font-size:11px}
+.cover-window-toolbar strong{padding:3px 7px;background:#e6efe7;color:#285536;border-radius:5px}
+@media(max-width:480px){.cover-window-bar{grid-template-columns:auto minmax(0,1fr)}.cover-window-app{grid-column:2}}
 .cover-panel h2{margin:0;padding:12px 14px;background:#f7e7ef;color:#58223d;font-size:15px}
 .cover-panel-content{padding:14px}
 .cover-panel p{margin:0 0 10px}
@@ -446,6 +457,11 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 </div>
 <div class="cover-workspace" aria-label="Illustrative healthcare IT project previews">
 <article class="cover-panel cover-timeline">
+<header>
+<div class="cover-window-bar"><span class="cover-window-lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="cover-window-name">Project Timeline.numbers</span><span class="cover-window-app">Numbers</span></div>
+<div class="cover-window-toolbar"><strong>Timeline</strong><span>Jan–May</span></div>
+</header>
+
 <h2>Healthcare IT Implementation · Project Timeline</h2>
 <div class="cover-panel-content">
 <p class="cover-example">Sample project plan</p>
@@ -456,8 +472,18 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 <span>Testing (UAT)</span><div class="cover-track"><span style="--months:3/5;--bar:#ee90bb"></span></div>
 <span>Deployment &amp; Handoff</span><div class="cover-track"><span style="--months:4/6"></span></div>
 </div></div></article>
-<article class="cover-panel"><h2>Key Focus</h2><div class="cover-panel-content"><ul class="cover-checklist"><li>Project planning</li><li>Stakeholder alignment</li><li>Delivery and testing</li><li>Operational handoff</li></ul></div></article>
-<article class="cover-panel cover-snapshot"><h2>Project Snapshot</h2><div class="cover-panel-content"><p><strong>Healthcare IT Implementation</strong></p><p class="cover-example">Illustrative progress · 78%</p><progress value="78" max="100" aria-label="Illustrative project progress">78%</progress></div></article>
+<article class="cover-panel">
+<header>
+<div class="cover-window-bar"><span class="cover-window-lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="cover-window-name">Project Notes</span><span class="cover-window-app">Notes</span></div>
+<div class="cover-window-toolbar"><span>Checklist</span></div>
+</header>
+<h2>Key Focus</h2><div class="cover-panel-content"><ul class="cover-checklist"><li>Project planning</li><li>Stakeholder alignment</li><li>Delivery and testing</li><li>Operational handoff</li></ul></div></article>
+<article class="cover-panel cover-snapshot">
+<header>
+<div class="cover-window-bar"><span class="cover-window-lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="cover-window-name">Project Snapshot.pdf</span><span class="cover-window-app">Preview</span></div>
+<div class="cover-window-toolbar"><span>Page 1 of 1</span></div>
+</header>
+<h2>Project Snapshot</h2><div class="cover-panel-content"><p><strong>Healthcare IT Implementation</strong></p><p class="cover-example">Illustrative progress · 78%</p><progress value="78" max="100" aria-label="Illustrative project progress">78%</progress></div></article>
 </div>
 </div>
 <div class="cover-pagination">
