@@ -373,6 +373,9 @@ section{scroll-margin-top:0}
 .cover-workspace{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
 .cover-panel{min-width:0;border:1px solid #fff9;border-radius:16px;background:#fff9fc;box-shadow:0 14px 24px #842b5040;overflow:hidden}
 .cover-timeline{grid-column:1/-1}
+.cover-timeline-reference{display:block;color:#741539;font-size:13px;font-weight:700}
+.cover-timeline-reference img{display:block;width:100%;height:auto}
+.cover-timeline-reference span{display:block;padding:8px 12px}
 .cover-window-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:8px 10px;background:linear-gradient(#fbf8fa,#eee8ed);border-bottom:1px solid #ddd0d9;color:#442938;font-size:12px;line-height:1.2}
 .cover-window-lights{display:flex;gap:4px}
 .cover-window-lights span{width:8px;height:8px;border-radius:50%;background:var(--light);box-shadow:inset 0 0 0 1px #0002}
@@ -382,18 +385,12 @@ section{scroll-margin-top:0}
 .cover-window-name{font-weight:700;overflow-wrap:anywhere}
 .cover-window-app{color:#65525e;font-size:10px}
 .cover-window-toolbar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:6px 10px;background:#f9f5f8;border-bottom:1px solid #eadde6;color:#604955;font-size:11px}
-.cover-window-toolbar strong{padding:3px 7px;background:#e6efe7;color:#285536;border-radius:5px}
 @media(max-width:480px){.cover-window-bar{grid-template-columns:auto minmax(0,1fr)}.cover-window-app{grid-column:2}}
 .cover-panel h2{margin:0;padding:12px 14px;background:#f7e7ef;color:#58223d;font-size:15px}
 .cover-panel-content{padding:14px}
 .cover-panel p{margin:0 0 10px}
 .cover-panel p:last-child{margin-bottom:0}
 .cover-example{font-size:13px;color:#714c63}
-.cover-chart{display:grid;grid-template-columns:minmax(90px,1.3fr) minmax(0,2fr);font-size:clamp(11px,1.2vw,14px);color:#412236}
-.cover-chart > *{border-bottom:1px solid #eed5e2;padding:6px}
-.cover-months{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;color:#6b3b53}
-.cover-track{display:grid;grid-template-columns:repeat(5,1fr);align-items:center;background:repeating-linear-gradient(to right,#eed5e2 0 1px,transparent 1px 20%)}
-.cover-track span{height:11px;border-radius:12px;background:var(--bar,#bd3070);grid-column:var(--months)}
 .cover-checklist{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.4}
 .cover-checklist li+li{margin-top:7px}
 .cover-checklist li::before{content:"✓";color:#a81652;margin-right:8px;font-weight:bold}
@@ -457,21 +454,11 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 </div>
 <div class="cover-workspace" aria-label="Illustrative healthcare IT project previews">
 <article class="cover-panel cover-timeline">
-<header>
-<div class="cover-window-bar"><span class="cover-window-lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="cover-window-name">Project Timeline.numbers</span><span class="cover-window-app">Numbers</span></div>
-<div class="cover-window-toolbar"><strong>Timeline</strong><span>Jan–May</span></div>
-</header>
-
-<h2>Healthcare IT Implementation · Project Timeline</h2>
-<div class="cover-panel-content">
-<p class="cover-example">Sample project plan</p>
-<div class="cover-chart" role="img" aria-label="Requirements and planning from January to February, build and configuration from February to March, testing from March to April, and deployment and handoff from April to May.">
-<span>Phase</span><div class="cover-months"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span></div>
-<span>Requirements &amp; Planning</span><div class="cover-track"><span style="--months:1/3"></span></div>
-<span>Build &amp; Configuration</span><div class="cover-track"><span style="--months:2/4;--bar:#e2589b"></span></div>
-<span>Testing (UAT)</span><div class="cover-track"><span style="--months:3/5;--bar:#ee90bb"></span></div>
-<span>Deployment &amp; Handoff</span><div class="cover-track"><span style="--months:4/6"></span></div>
-</div></div></article>
+<a class="cover-timeline-reference" href="numbers-timeline.png" target="_blank" rel="noopener">
+<img src="numbers-timeline.png" width="1536" height="1024" alt="Illustrative Healthcare IT Implementation timeline in Numbers, showing task statuses, start and end dates, and a January–May schedule across planning, configuration, testing, and deployment.">
+<span>Open full-size Numbers timeline ↗</span>
+</a>
+</article>
 <article class="cover-panel">
 <header>
 <div class="cover-window-bar"><span class="cover-window-lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="cover-window-name">Project Notes</span><span class="cover-window-app">Notes</span></div>
