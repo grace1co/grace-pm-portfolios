@@ -439,8 +439,11 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 #resume .resume-actions{display:flex;flex-wrap:wrap;gap:4px 20px;margin:3px 0 5px}
 #resume .resume-actions a{display:inline-block;padding:5px 0;font-size:15px;font-weight:700;text-underline-offset:3px}
 #resume .resume-scroll-hint{max-width:unset;margin:0 0 10px;color:#6d4560;font-size:13px;line-height:1.45}
-#resume .resume-pages{--paper-height:min(max(240px,calc(100svh - 205px)),129.3cqw);display:grid;justify-items:center;align-content:start;gap:18px;width:min(100%,calc(var(--paper-height) * 1160 / 1500 + 16px));height:var(--paper-height);margin:0 auto;overflow:auto;scrollbar-gutter:stable}
+#resume .resume-pages{display:grid;justify-items:center;align-content:start;gap:18px;width:100%;height:var(--paper-height);margin:0 auto;overflow:auto;scrollbar-gutter:stable}
 #resume .resume-pages img{display:block;width:100%;height:var(--paper-height);object-fit:contain;background:#fff;box-shadow:0 3px 12px #762b491c}
+#resume .resume-paper{--paper-height:min(max(240px,calc(100svh - 205px)),129.3cqw);position:relative;width:min(100%,calc(var(--paper-height) * 1160 / 1500 + 16px));margin-inline:auto}
+.resume-expand-icon{position:absolute;z-index:1;top:8px;right:20px;display:grid;place-items:center;width:36px;height:36px;padding:0;box-shadow:0 1px 5px #49263a26}
+@media print{#resume .resume-paper{width:100%}.resume-expand-icon{display:none}}
 .resume-view-actions{display:flex;align-items:center;justify-content:center;min-height:40px;margin-top:4px}
 .resume-view-button{border:1px solid #e5b4cd;border-radius:24px;background:#fff6fa;color:#842954;padding:7px 13px;font:700 14px/1.3 Arial,sans-serif;cursor:pointer}
 .resume-view-button:hover{background:#fbe1ed}
@@ -545,10 +548,12 @@ body:has(.resume-dialog[open]){overflow:hidden}
 <div class="resume-actions">
   <a href="resume.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a>
   <a href="resume.pdf" download>Download PDF</a>
-  <button type="button" class="resume-view-button" id="expandResume" aria-haspopup="dialog" aria-controls="resumeDialog">Expand résumé</button>
 </div>
 <p class="resume-scroll-hint" id="resume-scroll-hint">Scroll inside the résumé to view page 2.</p>
+<div class="resume-paper">
+<button type="button" class="resume-view-button resume-expand-icon" id="expandResume" aria-label="Expand résumé" title="Expand résumé" aria-haspopup="dialog" aria-controls="resumeDialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
 <div class="resume-pages" id="inlineResumePages" role="region" tabindex="0" aria-label="Scrollable résumé, two pages" aria-describedby="resume-scroll-hint"><img src="resume-page-1.webp" alt="Résumé page 1 of 2" width="1160" height="1500" loading="lazy" decoding="async"><img src="resume-page-2.webp" alt="Résumé page 2 of 2" width="1160" height="1500" loading="lazy" decoding="async"></div>
+</div>
 <div class="resume-view-actions"><button type="button" class="resume-view-button resume-scroll-arrow" hidden aria-controls="inlineResumePages" aria-label="Scroll down in résumé">↓</button></div>
 </div>
 </section><div id="nav" hidden="" aria-hidden="true"></div>
