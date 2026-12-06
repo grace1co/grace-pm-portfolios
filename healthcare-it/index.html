@@ -359,7 +359,7 @@ section{scroll-margin-top:0}
 </style><style id="desktop-portfolio-cover">
 #cover{min-height:100svh;display:grid;align-content:center;justify-items:center;gap:clamp(22px,5vh,54px);padding:clamp(32px,8vh,84px) 6vw 22px;background:radial-gradient(ellipse at 20% 10%,#fff2f7,transparent 55%),radial-gradient(ellipse at 95% 60%,#ed93bb,transparent 70%),linear-gradient(145deg,#f4afce,#ffe4ef 55%,#f6a8ca)}
 #cover::before,#cover::after{display:none}
-.cover-opening{width:min(1320px,100%);display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.35fr);gap:clamp(26px,5.5vw,84px);align-items:center}
+.cover-opening{width:min(1320px,100%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(26px,5.5vw,84px);align-items:center}
 .cover-kicker{margin:0 0 16px;padding-bottom:12px;border-bottom:2px solid #aa1751;color:#6b1130;font-size:clamp(11px,1.2vw,17px);font-weight:750;letter-spacing:.18em;text-transform:uppercase}
 .cover-identity h1{margin:0;color:#680e2e;font:400 clamp(49px,7.65vw,112px)/.88 Georgia,serif;letter-spacing:-.065em}
 .cover-role{display:inline-block;margin:18px 0 14px;padding:5px 12px;color:#920d46;background:#fac2dc;border-radius:9px;font-weight:750;font-size:clamp(17px,2vw,24px)}
@@ -370,16 +370,38 @@ section{scroll-margin-top:0}
 #cover .cta{background:linear-gradient(#bd306d,#a41650);color:white;box-shadow:none}
 #cover .cover-resume{border:1px solid #8e1747;color:#741539}
 #cover .cover-links a:hover{box-shadow:0 3px 10px #85174e38}
-.cover-workspace{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
-.cover-panel{min-width:0;border:1px solid #fff9;border-radius:16px;background:#fff9fc;box-shadow:0 14px 24px #842b5040;overflow:hidden}
-.cover-timeline{grid-column:1/-1}
-.cover-panel img{display:block;width:100%;height:auto;border-radius:1.7% / 2.8%}
+.cover-workspace{position:relative;isolation:isolate;display:grid;align-items:center;min-width:0;min-height:clamp(350px,39vw,525px);container-type:inline-size}
+.cover-panel{border:1px solid #d8adc3;border-radius:14px;background:#fffafd;box-shadow:0 12px 26px #73274521;overflow:hidden}
+.cover-window-title{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:9px;padding:10px 12px;background:linear-gradient(#faf3f7,#eedee8);border-bottom:1px solid #ebdae4;color:#4d3041;font-size:clamp(11px,2.7cqw,15px);font-weight:700}
+.cover-window-lights{display:flex;gap:5px}
+.cover-window-lights i{width:9px;height:9px;border-radius:50%;background:#ff5f57;box-shadow:inset 0 0 0 1px #0002}
+.cover-window-lights i:nth-child(2){background:#febc2e}
+.cover-window-lights i:nth-child(3){background:#28c840}
+.cover-window-app{font-size:.8em;font-weight:400;color:#70586a}
+.cover-timeline{position:relative;z-index:2;width:83%;margin-block:64px}
+.cover-timeline-body{padding:clamp(12px,3.5cqw,24px)}
+.cover-timeline h2{margin:0 0 10px;color:#6a2147;font-size:clamp(16px,4.5cqw,25px)}
+.cover-timeline table{width:100%;table-layout:fixed;border-collapse:collapse;color:#563b4d;font-size:clamp(10px,2.6cqw,15px)}
+.cover-timeline caption{caption-side:bottom;text-align:left;padding-top:10px;font-size:.76em;color:#725668}
+.cover-timeline th,.cover-timeline td{padding:7px 2px;border-bottom:1px solid #f0dce6}
+.cover-timeline thead th{font-weight:600;text-align:center}
+.cover-timeline th:first-child{width:36%;text-align:left;font-weight:600}
+.cover-timeline td{background:repeating-linear-gradient(to right,#f2e1ea 0 1px,transparent 1px 20%)}
+.cover-gantt-bar{display:block;width:33%;height:clamp(8px,2.1cqw,12px);margin-left:var(--start);border-radius:20px;background:#bc2b6e}
+.cover-timeline tr:nth-child(even) .cover-gantt-bar{background:#ed80b4}
+.cover-window-back{position:absolute;right:3%;width:78%;height:54%;background:#fff7fb;border-color:#e1bdd0;box-shadow:0 6px 15px #73274517}
+.cover-window-report{top:4%;right:5%;transform:rotate(-5deg)}
+.cover-window-jira{bottom:4%;transform:rotate(4deg)}
+.cover-window-back-body{padding:12px 14px;text-align:right;color:#79536b;font-size:clamp(10px,2.6cqw,15px)}
+.cover-window-jira .cover-window-back-body{position:absolute;inset:auto 0 3px}
+.cover-window-back-body span{display:block;width:63%;height:9px;margin:8px 0 0 auto;border-radius:7px;background:#f2d7e5}
+.cover-window-back-body span:last-child{width:45%;background:#eadce9}
+@media(max-width:420px){.cover-workspace{min-height:310px}.cover-timeline{width:88%;margin-block:48px}.cover-window-title{padding:7px;gap:6px}.cover-window-lights{gap:3px}.cover-window-lights i{width:7px;height:7px}}
 .cover-pagination{width:min(1320px,100%);min-height:42px;display:grid;grid-template-columns:42px 1fr 42px;align-items:center;justify-items:center}
 #cover .nav-arrow,#cover .gallery-toggle{width:42px;height:42px}
 body:not(.past-cover) #cover .nav-arrows{position:static;transform:none;grid-column:2}
 body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 @media(max-width:780px){.cover-opening{grid-template-columns:1fr;width:min(540px,100%)}.cover-identity h1 br{display:none}.cover-identity h1 br::after{content:" "}}
-@media(max-width:370px){.cover-workspace{grid-template-columns:1fr}.cover-timeline{grid-column:auto}}
 </style><style id="applied-experience-style">
 #experience .results-inner{max-width:1120px}
 #experience .project-grid{gap:14px;align-items:stretch}
@@ -430,15 +452,30 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 <p class="positioning-intro">I turn complex healthcare and technology initiatives into clear plans, coordinated execution, and measurable outcomes.</p>
 <div class="cover-links"><a class="cta" href="#experience">Explore My Portfolio <span aria-hidden="true">→</span></a><a class="cover-resume" href="#resume">View Résumé</a></div>
 </div>
-<div class="cover-workspace" aria-label="Illustrative healthcare IT mockups">
+<div class="cover-workspace" aria-label="Illustrative healthcare IT workspace">
+<article class="cover-panel cover-window-back cover-window-report" aria-hidden="true">
+<div class="cover-window-title"><span class="cover-window-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Project Report.pdf</span><span class="cover-window-app">Preview</span></div>
+<div class="cover-window-back-body"><strong>Project Summary</strong><span></span><span></span></div>
+</article>
+<article class="cover-panel cover-window-back cover-window-jira" aria-hidden="true">
+<div class="cover-window-title"><span class="cover-window-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>UAT Issue · DOC-024</span><span class="cover-window-app">Jira</span></div>
+<div class="cover-window-back-body"><strong>Approval workflow access</strong><span></span><span></span></div>
+</article>
 <article class="cover-panel cover-timeline">
-<img src="numbers-timeline.webp" width="1484" height="903" alt="Healthcare IT implementation timeline with task statuses, dates, and January–May schedule bars.">
-</article>
-<article class="cover-panel">
-<img src="preview-summary.webp" width="1469" height="896" alt="Healthcare IT implementation project summary with overview, project role, tools, outcomes, and milestones.">
-</article>
-<article class="cover-panel">
-<img src="jira-issue.webp" width="1466" height="925" alt="Jira issue DOC-024 documenting approval workflow access, acceptance criteria, and staging retest.">
+<div class="cover-window-title"><span class="cover-window-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Timeline.numbers</span><span class="cover-window-app">Numbers</span></div>
+<div class="cover-timeline-body">
+<h2>Implementation Timeline</h2>
+<table>
+<caption>Illustrative project schedule</caption>
+<thead><tr><th scope="col">Phase</th><th scope="col">Jan</th><th scope="col">Feb</th><th scope="col">Mar</th><th scope="col">Apr</th><th scope="col">May</th></tr></thead>
+<tbody>
+<tr><th scope="row">Planning</th><td colspan="5" aria-label="January to February"><span class="cover-gantt-bar" style="--start:3%"></span></td></tr>
+<tr><th scope="row">Configuration</th><td colspan="5" aria-label="February to March"><span class="cover-gantt-bar" style="--start:23%"></span></td></tr>
+<tr><th scope="row">Testing</th><td colspan="5" aria-label="March to April"><span class="cover-gantt-bar" style="--start:43%"></span></td></tr>
+<tr><th scope="row">Deployment</th><td colspan="5" aria-label="April to May"><span class="cover-gantt-bar" style="--start:63%"></span></td></tr>
+</tbody>
+</table>
+</div>
 </article>
 </div>
 </div>
