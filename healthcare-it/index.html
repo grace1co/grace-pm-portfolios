@@ -441,33 +441,9 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 #resume .resume-actions a{display:inline-flex;align-items:center;gap:7px;border:1px solid #a51a4e;border-radius:30px;padding:8px clamp(11px,2vw,24px);color:#790f35;font-size:clamp(13px,1.5vw,16px);font-weight:700;line-height:1.3;text-decoration:none}
 #resume .resume-actions a:first-child{color:#fff;background:#a51a4e}
 #resume .resume-actions a:hover{box-shadow:0 2px 8px #87274f44}
-#resume .resume-page-status{display:grid;justify-items:center;gap:5px;margin:12px 0 0;color:#790f35;font-size:14px;line-height:1.3}
-.resume-page-dots{display:flex;gap:9px}
-.resume-page-dots span{width:8px;height:8px;border-radius:50%;background:#ecb4cb}
-.resume-page-dots [data-current]{background:#870f3e}
-@media print{#resume .resume-page-status{display:none}}
-#resume .resume-pages{display:grid;justify-items:center;align-content:start;gap:18px;width:100%;height:var(--paper-height);margin:0 auto;overflow:auto;scrollbar-gutter:stable}
-#resume .resume-pages img{display:block;width:100%;height:var(--paper-height);object-fit:contain;background:#fff;box-shadow:0 3px 12px #762b491c}
-#resume .resume-paper{--paper-height:min(max(240px,calc(100svh - 245px)),129.3cqw);position:relative;width:min(100%,calc(var(--paper-height) * 1160 / 1500 + 16px));margin-inline:auto;background:white;box-shadow:0 5px 22px #762b4933}
-.resume-expand-icon{position:absolute;z-index:1;top:8px;right:20px;display:grid;place-items:center;width:36px;height:36px;padding:0;box-shadow:0 1px 5px #49263a26}
-@media print{#resume .resume-paper{width:100%}.resume-expand-icon{display:none}}
-.resume-view-actions{display:flex;align-items:center;justify-content:center;min-height:40px;margin-top:4px}
-.resume-view-button{border:1px solid #e5b4cd;border-radius:24px;background:#fff6fa;color:#842954;padding:7px 13px;font:700 14px/1.3 Arial,sans-serif;cursor:pointer}
-.resume-view-button:hover{background:#fbe1ed}
-.resume-view-button:focus-visible{outline:2px solid #803565;outline-offset:3px}
-.resume-scroll-arrow{width:36px;height:36px;padding:0;font-size:21px}
-.resume-dialog{width:min(94vw,950px);max-width:none;max-height:94dvh;padding:0;border:1px solid #e5c7d7;border-radius:16px;background:#fff7fb;color:#49263a;box-shadow:0 18px 65px #32132455;overflow:hidden}
-.resume-dialog[open]{display:flex;flex-direction:column}
-.resume-dialog::backdrop{background:#2d182959}
-body:has(.resume-dialog[open]){overflow:hidden}
-.resume-dialog-header{display:flex;align-items:center;justify-content:space-between;flex-shrink:0;padding:8px 14px;border-bottom:1px solid #ead5e0}
-.resume-dialog-header h2{margin:0;font:700 20px/1.2 Georgia,serif}
-.resume-dialog-pages{min-height:0;overflow:auto;overscroll-behavior:contain;padding:12px;background:#f2e9ef}
-.resume-dialog-pages img{display:block;width:100%;height:auto;background:white;box-shadow:0 2px 8px #32132419}
-.resume-dialog-pages img+img{margin-top:14px}
-.resume-dialog .resume-view-actions{flex-shrink:0;margin:0}
-@media print{#resume .resume-view-actions{display:none}}
-@media print{#resume .resume-actions{display:none}#resume .resume-pages{width:100%;height:auto;overflow:visible;scrollbar-gutter:auto}#resume .resume-pages img{height:auto;box-shadow:none;break-after:page}#resume .resume-pages img:last-child{break-after:auto}}
+#resume .resume-pages{display:grid;gap:clamp(16px,3vw,32px);width:min(100%,820px);margin-inline:auto}
+#resume .resume-pages img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 3px 14px #762b492a}
+@media print{#resume .resume-actions{display:none}#resume .resume-pages{width:100%;gap:0}#resume .resume-pages img{box-shadow:none;break-after:page}#resume .resume-pages img:last-child{break-after:auto}}
 </style></head><body><main id="cover">
 <div class="cover-opening">
 <div class="cover-identity">
@@ -558,22 +534,12 @@ body:has(.resume-dialog[open]){overflow:hidden}
   <a href="resume.pdf" download><span aria-hidden="true">↓</span> Download</a>
 </div>
 </div>
-<div class="resume-paper">
-<button type="button" class="resume-view-button resume-expand-icon" id="expandResume" aria-label="Expand résumé" title="Expand résumé" aria-haspopup="dialog" aria-controls="resumeDialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 10.5 20 4m-5.5 0H20v5.5M10.5 13.5 4 20m0-5.5V20h5.5"/></svg></button>
-<div class="resume-pages" id="inlineResumePages" role="region" tabindex="0" aria-label="Scrollable résumé, two pages"><img src="resume-page-1.webp" alt="Résumé page 1 of 2" width="1160" height="1500" loading="lazy" decoding="async"><img src="resume-page-2.webp" alt="Résumé page 2 of 2" width="1160" height="1500" loading="lazy" decoding="async"></div>
+<div class="resume-pages">
+<img src="resume-page-1.webp" alt="Résumé page 1 of 2" width="1160" height="1500" loading="lazy" decoding="async">
+<img src="resume-page-2.webp" alt="Résumé page 2 of 2" width="1160" height="1500" loading="lazy" decoding="async">
 </div>
-<div class="resume-page-status">
-<span id="resumePageStatus" aria-live="polite">Page 1 of 2</span>
-<span class="resume-page-dots" aria-hidden="true"><span data-current></span><span></span></span>
-</div>
-<div class="resume-view-actions"><button type="button" class="resume-view-button resume-scroll-arrow" hidden aria-controls="inlineResumePages" aria-label="Scroll down in résumé">↓</button></div>
 </div>
 </section><div id="nav" hidden="" aria-hidden="true"></div>
-<dialog class="resume-dialog" id="resumeDialog" aria-labelledby="resumeDialogTitle">
-<div class="resume-dialog-header"><h2 id="resumeDialogTitle">Résumé</h2><form method="dialog"><button class="resume-view-button" autofocus>Close</button></form></div>
-<div class="resume-dialog-pages" id="expandedResumePages" role="region" tabindex="0" aria-label="Expanded résumé, two pages"></div>
-<div class="resume-view-actions"><button type="button" class="resume-view-button resume-scroll-arrow" hidden aria-controls="expandedResumePages" aria-label="Scroll down in expanded résumé">↓</button></div>
-</dialog>
 <dialog class="gallery-view" id="galleryView" aria-labelledby="galleryTitle"><div class="gallery-header"><h2 class="gallery-title" id="galleryTitle">Portfolio Overview</h2><button type="button" class="gallery-close" id="galleryClose" aria-label="Close overview">×</button></div><div class="gallery-grid" id="galleryGrid"></div></dialog><script>
 (function(){
 const tabs=Array.from(document.querySelectorAll('.case-tabs [role="tab"]'));
@@ -654,62 +620,5 @@ else if(event.key==='ArrowLeft'){event.preventDefault();go(current-1)}
 else if(event.key.toLowerCase()==='g'){event.preventDefault();openGallery()}
 });
 track();
-})();
-</script><script>
-(() => {
-  const inlinePages = document.getElementById('inlineResumePages');
-  const expandedPages = document.getElementById('expandedResumePages');
-  const dialog = document.getElementById('resumeDialog');
-  const expand = document.getElementById('expandResume');
-
-  function bindScrollArrow(pages) {
-    const arrow = document.querySelector('[aria-controls="' + pages.id + '"]');
-    function refresh() {
-      const atEnd = pages.scrollHeight - pages.clientHeight - pages.scrollTop <= 2;
-      if (atEnd && document.activeElement === arrow) pages.focus({preventScroll:true});
-      arrow.hidden = atEnd;
-    }
-    pages.addEventListener('scroll', refresh, {passive:true});
-    const observer = new ResizeObserver(refresh);
-    observer.observe(pages);
-    for (const image of pages.children) observer.observe(image);
-    arrow.addEventListener('click', () => {
-      pages.scrollBy({
-        top:pages.clientHeight,
-        behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
-      });
-    });
-    refresh();
-    return refresh;
-  }
-
-  expandedPages.append(...Array.from(inlinePages.children, image => image.cloneNode()));
-  bindScrollArrow(inlinePages);
-  const status = document.getElementById('resumePageStatus');
-  const dots = status.nextElementSibling.children;
-  let currentPage = 1;
-  inlinePages.addEventListener('scroll', () => {
-    const secondPage = inlinePages.children[1].getBoundingClientRect();
-    const viewport = inlinePages.getBoundingClientRect();
-    const page = secondPage.top < viewport.top + viewport.height / 2 ? 2 : 1;
-    if (page === currentPage) return;
-    currentPage = page;
-    status.textContent = 'Page ' + page + ' of 2';
-    dots[0].toggleAttribute('data-current', page === 1);
-    dots[1].toggleAttribute('data-current', page === 2);
-  }, {passive:true});
-  const refreshExpanded = bindScrollArrow(expandedPages);
-
-  expand.addEventListener('click', () => {
-    dialog.showModal();
-    expandedPages.scrollTop = 0;
-    refreshExpanded();
-  });
-  dialog.addEventListener('click', event => {
-    if (event.target !== dialog) return;
-    const bounds = dialog.getBoundingClientRect();
-    if (event.clientX < bounds.left || event.clientX > bounds.right ||
-        event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
-  });
 })();
 </script></body></html>
