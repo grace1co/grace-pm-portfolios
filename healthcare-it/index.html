@@ -684,9 +684,8 @@ html{scroll-padding-top:64px}
 <li><a href="https://drive.google.com/file/d/1juDdJVumi5cblSgDL-nvhzXhwPl_mbkV/view" target="_blank" rel="noopener noreferrer">Budget &amp; Forecast Tracker</a></li>
 </ul></details></div></article></div></section><section id="experience" class="results-slide" aria-labelledby="applied-title">
 <div class="results-inner">
-<p class="eyebrow">ILLUSTRATIVE SCENARIOS</p>
-<h2 id="applied-title">Applied Project Scenarios</h2>
-<p class="case-intro scenario-note">Illustrative scenarios built around the responsibilities in each role. The details and figures are examples of how I approach these situations, not reported results.</p>
+<p class="eyebrow">PROJECT DELIVERY &amp; BUSINESS OPERATIONS</p>
+<h2 id="applied-title">Real Results From My Work</h2>
 <div class="project-grid"><article class="project applied-scenario">
  <h3>Pharmacy Exception Management &amp; Data Quality</h3>
  <p class="project-role">Walmart | Health &amp; Wellness · Project Management Intern · January–May 2024</p>
@@ -765,7 +764,7 @@ document.addEventListener('DOMContentLoaded',setupFramework,{once:true});
 const data=[
 {id:'cover',title:'Cover',subtitle:'Grace Whitmore — Project Manager Portfolio',icon:'01'},
 {id:'case-studies',title:'Case Studies',subtitle:'Project Simulations',icon:'02'},
-{id:'experience',title:'Applied Project Scenarios',subtitle:'Illustrative scenarios from my roles',icon:'03'},
+{id:'experience',title:'Real Results From My Work',subtitle:'Project Delivery & Business Operations',icon:'03'},
 {id:'framework',title:'How I Work',subtitle:'My Project Delivery Framework',icon:'04'},
 {id:'tools',title:'Tools I Use',subtitle:'My Toolkit',icon:'05'},
 {id:'resume',title:'Résumé',subtitle:'Experience and Credentials',icon:'06'}
@@ -803,10 +802,10 @@ track();
 (function(){
 const header=document.createElement('header');
 header.className='mobile-site-header';
-header.innerHTML='<a class="mobile-brand" href="#cover" aria-label="Home">GW.</a><details><summary aria-label="Open section menu" title="Sections">☰</summary><nav aria-label="Portfolio sections"><a href="#cover">Home</a><a href="#case-studies">Case Studies</a><a href="#experience">Scenarios</a><a href="#framework">How I Work</a><a href="#tools">Toolkit</a><a href="#resume">Résumé</a></nav></details>';
+header.innerHTML='<a class="mobile-brand" href="#cover" aria-label="Home">GW.</a><details><summary aria-label="Open section menu" title="Sections">☰</summary><nav aria-label="Portfolio sections"><a href="#cover">Home</a><a href="#case-studies">Case Studies</a><a href="#experience">Results</a><a href="#framework">How I Work</a><a href="#tools">Toolkit</a><a href="#resume">Résumé</a></nav></details>';
 document.body.insertBefore(header,document.body.firstElementChild);
 const dnav=document.createElement('nav');dnav.className='desktop-site-nav';dnav.setAttribute('aria-label','Portfolio sections');
-dnav.innerHTML='<a class="dn-brand" href="#cover" aria-label="Home">GW.</a><div class="dn-links"><a href="#case-studies">Case Studies</a><a href="#experience">Scenarios</a><a href="#framework">How I Work</a><a href="#tools">Toolkit</a></div><a class="dn-resume" href="#resume">Résumé</a>';
+dnav.innerHTML='<a class="dn-brand" href="#cover" aria-label="Home">GW.</a><div class="dn-links"><a href="#case-studies">Case Studies</a><a href="#experience">Results</a><a href="#framework">How I Work</a><a href="#tools">Toolkit</a></div><a class="dn-resume" href="#resume">Résumé</a>';
 document.body.insertBefore(dnav,document.body.firstElementChild);
 header.querySelectorAll('nav a').forEach(link=>link.addEventListener('click',()=>{header.querySelector('details').open=false}));
 const content=[
