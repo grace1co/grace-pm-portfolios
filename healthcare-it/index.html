@@ -374,28 +374,8 @@ section{scroll-margin-top:0}
 .cover-panel{min-width:0;border:1px solid #fff9;border-radius:16px;background:#fff9fc;box-shadow:0 14px 24px #842b5040;overflow:hidden}
 .cover-timeline{grid-column:1/-1}
 .cover-timeline-reference{display:block;color:#741539;font-size:13px;font-weight:700}
-.cover-timeline-reference img{display:block;width:100%;height:auto}
+.cover-timeline-reference img{display:block;width:100%;height:auto;border-radius:1.7% / 2.8%}
 .cover-timeline-reference span{display:block;padding:8px 12px}
-.cover-window-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:8px 10px;background:linear-gradient(#fbf8fa,#eee8ed);border-bottom:1px solid #ddd0d9;color:#442938;font-size:12px;line-height:1.2}
-.cover-window-lights{display:flex;gap:4px}
-.cover-window-lights span{width:8px;height:8px;border-radius:50%;background:var(--light);box-shadow:inset 0 0 0 1px #0002}
-.cover-window-lights span:nth-child(1){--light:#ff5f57}
-.cover-window-lights span:nth-child(2){--light:#febc2e}
-.cover-window-lights span:nth-child(3){--light:#28c840}
-.cover-window-name{font-weight:700;overflow-wrap:anywhere}
-.cover-window-app{color:#65525e;font-size:10px}
-.cover-window-toolbar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:6px 10px;background:#f9f5f8;border-bottom:1px solid #eadde6;color:#604955;font-size:11px}
-@media(max-width:480px){.cover-window-bar{grid-template-columns:auto minmax(0,1fr)}.cover-window-app{grid-column:2}}
-.cover-panel h2{margin:0;padding:12px 14px;background:#f7e7ef;color:#58223d;font-size:15px}
-.cover-panel-content{padding:14px}
-.cover-panel p{margin:0 0 10px}
-.cover-panel p:last-child{margin-bottom:0}
-.cover-example{font-size:13px;color:#714c63}
-.cover-checklist{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.4}
-.cover-checklist li+li{margin-top:7px}
-.cover-checklist li::before{content:"✓";color:#a81652;margin-right:8px;font-weight:bold}
-.cover-snapshot strong{display:block;color:#690e30;font-size:clamp(16px,1.8vw,22px)}
-.cover-snapshot progress{width:100%;accent-color:#b92162}
 .cover-pagination{width:min(1320px,100%);min-height:42px;display:grid;grid-template-columns:42px 1fr 42px;align-items:center;justify-items:center}
 #cover .nav-arrow,#cover .gallery-toggle{width:42px;height:42px}
 body:not(.past-cover) #cover .nav-arrows{position:static;transform:none;grid-column:2}
@@ -454,23 +434,23 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
 </div>
 <div class="cover-workspace" aria-label="Illustrative healthcare IT project previews">
 <article class="cover-panel cover-timeline">
-<a class="cover-timeline-reference" href="numbers-timeline.png" target="_blank" rel="noopener">
-<img src="numbers-timeline.png" width="1536" height="1024" alt="Illustrative Healthcare IT Implementation timeline in Numbers, showing task statuses, start and end dates, and a January–May schedule across planning, configuration, testing, and deployment.">
-<span>Open full-size Numbers timeline ↗</span>
+<a class="cover-timeline-reference" href="numbers-timeline.webp" target="_blank" rel="noopener">
+<img src="numbers-timeline.webp" width="1484" height="903" alt="Healthcare IT implementation timeline with task statuses, dates, and January–May schedule bars.">
+<span>Numbers project timeline ↗</span>
 </a>
 </article>
 <article class="cover-panel">
-<header>
-<div class="cover-window-bar"><span class="cover-window-lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="cover-window-name">Project Notes</span><span class="cover-window-app">Notes</span></div>
-<div class="cover-window-toolbar"><span>Checklist</span></div>
-</header>
-<h2>Key Focus</h2><div class="cover-panel-content"><ul class="cover-checklist"><li>Project planning</li><li>Stakeholder alignment</li><li>Delivery and testing</li><li>Operational handoff</li></ul></div></article>
-<article class="cover-panel cover-snapshot">
-<header>
-<div class="cover-window-bar"><span class="cover-window-lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="cover-window-name">Project Snapshot.pdf</span><span class="cover-window-app">Preview</span></div>
-<div class="cover-window-toolbar"><span>Page 1 of 1</span></div>
-</header>
-<h2>Project Snapshot</h2><div class="cover-panel-content"><p><strong>Healthcare IT Implementation</strong></p><p class="cover-example">Illustrative progress · 78%</p><progress value="78" max="100" aria-label="Illustrative project progress">78%</progress></div></article>
+<a class="cover-timeline-reference" href="preview-summary.webp" target="_blank" rel="noopener">
+<img src="preview-summary.webp" width="1469" height="896" alt="Healthcare IT implementation project summary with overview, project role, tools, outcomes, and milestones.">
+<span>Preview project summary ↗</span>
+</a>
+</article>
+<article class="cover-panel">
+<a class="cover-timeline-reference" href="jira-issue.webp" target="_blank" rel="noopener">
+<img src="jira-issue.webp" width="1466" height="925" alt="Jira issue DOC-024 documenting approval workflow access, acceptance criteria, and staging retest.">
+<span>Jira UAT issue ↗</span>
+</a>
+</article>
 </div>
 </div>
 <div class="cover-pagination">
