@@ -512,6 +512,25 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
  #case-studies .artifact-links li{overflow-wrap:anywhere}
 }
 @media(min-width:701px){.mobile-site-header{display:none}}
+
+/* Mobile visual correction: override legacy full-width gradient card headings. */
+@media(max-width:700px){
+ #experience{scroll-margin-top:84px!important;padding-top:58px!important}
+ #case-studies,#framework,#tools,#resume{scroll-margin-top:76px!important}
+ #experience .results-inner>.eyebrow{margin:0 0 9px;font-size:10px}
+ #experience h2{margin:0 0 23px!important;line-height:1.12!important}
+ #experience .project-grid{gap:14px!important}
+ #experience .project{border:1px solid #e8bacd!important;border-radius:16px!important;background:#fff9fc!important;box-shadow:0 2px 10px #7f30530b}
+ #experience .mobile-result-details>summary{padding:21px 20px!important}
+ #experience .mobile-result-details .result-org{font:700 11px/1.35 Arial,sans-serif!important;letter-spacing:.9px!important;color:#a03563!important;margin:0 34px 6px 0!important;text-transform:uppercase!important}
+ #experience .mobile-result-details .result-position{font:400 12px/1.45 Arial,sans-serif;color:#846778;margin:0 26px 15px}
+ #experience .project .mobile-result-details .result-title{display:block!important;min-height:0!important;height:auto!important;width:auto!important;margin:0 24px 10px 0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;color:#64223e!important;font:700 clamp(19px,5.6vw,23px)/1.23 Arial,sans-serif!important;letter-spacing:-.35px!important;text-align:left!important}
+ #experience .mobile-result-details .result-preview{margin:0 0 16px!important;font:400 14px/1.5 Arial,sans-serif!important;color:#624a58!important}
+ #experience .mobile-result-details .result-metric{display:inline-flex;max-width:100%;flex-wrap:wrap;gap:6px 9px;align-items:center;padding:8px 11px;border-radius:9px;background:#fae5ef;color:#7e385a;font:400 12px/1.4 Arial,sans-serif}
+ #experience .mobile-result-details .result-metric strong{font-size:18px!important;color:#8f2353}
+ #experience .mobile-result-details .result-expand{font-size:12px!important;margin-top:13px!important}
+ #experience .mobile-result-details summary:after{top:16px;right:18px;font-size:24px}
+}
 </style></head><body><main id="cover">
 <div class="cover-opening">
 <div class="cover-identity">
@@ -707,14 +726,17 @@ const title=card.querySelector('h3'),role=card.querySelector('.project-role'),dl
 if(!title||!role||!dl)return;
 const details=document.createElement('details');details.className='mobile-result-details';
 const summary=document.createElement('summary');
-const org=document.createElement('p');org.className='result-org';org.textContent=role.textContent;
+const org=document.createElement('p');org.className='result-org';
+org.textContent=['Walmart · Health & Wellness','Central Michigan University · Clinical Systems','K2 Services · Enterprise IT'][i];
+const position=document.createElement('p');position.className='result-position';
+position.textContent=['Project Management Intern · Jan–May 2024','Clinical Systems Project Assistant · Aug 2024–May 2025','IT Project Management Intern · Jan–May 2026'][i];
 const heading=document.createElement('h3');heading.className='result-title';heading.textContent=title.textContent;
 const preview=document.createElement('p');preview.className='result-preview';preview.textContent=content[i].summary;
 const metric=document.createElement('span');metric.className='result-metric';
 const strong=document.createElement('strong');strong.textContent=content[i].metric;
 metric.append(strong,document.createTextNode(content[i].label));
 const hint=document.createElement('span');hint.className='result-expand';hint.textContent='Read full experience';
-summary.append(org,heading,preview,metric,hint);
+summary.append(org,heading,position,preview,metric,hint);
 details.append(summary,dl);card.append(details);
 });
 const mq=window.matchMedia('(max-width:700px)');
