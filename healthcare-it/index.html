@@ -461,6 +461,12 @@ body:not(.past-cover) #cover .gallery-toggle{position:static;grid-column:3}
  .mobile-site-header nav{position:absolute;top:calc(100% + 12px);right:0;width:min(270px,calc(100vw - 35px));background:#fffafd;border:1px solid #e4b4c9;box-shadow:0 14px 30px #78365424;border-radius:15px;padding:9px;display:grid;gap:2px}
  .mobile-site-header nav a{display:block;color:#71324e;text-decoration:none;padding:11px 13px;border-radius:9px;font-size:15px}
  .mobile-site-header nav a:focus-visible,.mobile-site-header nav a:hover{background:#fce3ed}
+ /* Hide decorative app mockups only on phones; keep them on desktop. */
+ #cover .cover-workspace{display:none!important}
+ #cover .cover-opening{display:block;width:min(540px,100%);margin-inline:auto}
+ #cover .cover-identity{width:100%;min-width:0}
+ #cover{display:flex!important;flex-direction:column;justify-content:center;align-items:stretch;gap:0!important;min-height:calc(100svh - 56px)!important;padding:35px 22px 55px!important}
+ #cover .cover-links{flex-wrap:wrap;row-gap:12px}
  /* Keep desktop carousel behavior, but remove page-level floating overlays on phone. */
  #cover .cover-pagination,.nav-arrows,.gallery-toggle,#nav{display:none!important}
  #cover{min-height:0!important;height:auto!important;padding-bottom:48px!important}
