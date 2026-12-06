@@ -401,12 +401,12 @@ section{scroll-margin-top:0}
 #tools .tool-logo-item img{width:48px;height:48px;object-fit:contain;display:block}
 #tools .tool-group:first-child .tool-logo-item:last-child img,#tools .tool-group:nth-child(5) img{width:min(100%,72px)}
 </style><style id="embedded-resume">
-#resume .resume-inner{max-width:980px}
+#resume .resume-inner{max-width:980px;container-type:inline-size}
 #resume .resume-actions{display:flex;flex-wrap:wrap;gap:8px 20px;margin:8px 0 16px}
 #resume .resume-actions a{display:inline-block;padding:7px 0;font-size:15px;font-weight:700;text-underline-offset:3px}
-#resume .resume-pages{display:grid;gap:22px;max-width:800px;margin:0 auto}
+#resume .resume-pages{display:grid;align-content:start;gap:22px;max-width:800px;max-height:72svh;max-height:min(72svh,129cqw);margin:0 auto;overflow:auto;scrollbar-gutter:stable}
 #resume .resume-pages img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 3px 12px #762b491c}
-@media print{#resume .resume-pages img{box-shadow:none;break-after:page}#resume .resume-pages img:last-child{break-after:auto}}
+@media print{#resume .resume-pages{max-height:none;overflow:visible;scrollbar-gutter:auto}#resume .resume-pages img{box-shadow:none;break-after:page}#resume .resume-pages img:last-child{break-after:auto}}
 @media print{#resume .resume-actions{display:none}}
 </style></head><body><header class="masthead"><a class="brand" href="#">Grace Whitmore</a><span class="portfolio-label">PROJECT MANAGEMENT PORTFOLIO</span><button type="button" id="motion" aria-pressed="false">Pause motion</button></header><main id="cover">
 <div class="scene" aria-label="Grace Whitmore’s portfolio credential on a white lanyard">
@@ -471,7 +471,7 @@ section{scroll-margin-top:0}
   <a href="resume.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a>
   <a href="resume.pdf" download>Download PDF</a>
 </div>
-<div class="resume-pages" aria-label="Résumé preview"><img src="resume-page-1.webp" alt="Résumé page 1 of 2" width="1160" height="1500" loading="lazy" decoding="async"><img src="resume-page-2.webp" alt="Résumé page 2 of 2" width="1160" height="1500" loading="lazy" decoding="async"></div>
+<div class="resume-pages" role="region" tabindex="0" aria-label="Scrollable résumé, two pages"><img src="resume-page-1.webp" alt="Résumé page 1 of 2" width="1160" height="1500" loading="lazy" decoding="async"><img src="resume-page-2.webp" alt="Résumé page 2 of 2" width="1160" height="1500" loading="lazy" decoding="async"></div>
 </div>
 </section><div id="nav" hidden="" aria-hidden="true"></div>
 <div class="nav-arrows" aria-label="Section navigation"><button type="button" class="nav-arrow" id="prevSlide" aria-label="Previous slide" disabled="">‹</button><span class="nav-counter" id="navCounter" aria-live="polite">1 / 6</span><button type="button" class="nav-arrow" id="nextSlide" aria-label="Next slide">›</button></div>
